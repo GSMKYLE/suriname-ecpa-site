@@ -819,10 +819,10 @@ tailwind.config = {
         <div class="rounded-xl bg-emerald-deep p-7 text-white">
           <div class="text-[12px] uppercase tracking-[0.12em] text-gold">Key Figures</div>
           <div class="mt-5 space-y-5">
-            <div><div class="font-serif text-[30px] font-semibold">93%</div><div class="text-[13px] text-white/60">森林覆蓋率</div></div>
-            <div><div class="font-serif text-[30px] font-semibold">65.7<span class="text-[15px] text-gold"> 萬</span></div><div class="text-[13px] text-white/60">人口（2025）</div></div>
-            <div><div class="font-serif text-[30px] font-semibold">45<span class="text-[15px] text-gold"> 億美元</span></div><div class="text-[13px] text-white/60">國內生產總值</div></div>
-            <div><div class="font-serif text-[30px] font-semibold">5.8<span class="text-[15px] text-gold"> 億噸</span></div><div class="text-[13px] text-white/60">鋁土礦探明蘊藏量</div></div>
+            <div><div class="font-serif text-[30px] font-semibold" data-fig="forest">93%</div><div class="text-[13px] text-white/60">森林覆蓋率</div></div>
+            <div><div class="font-serif text-[30px] font-semibold" data-fig="population">65.7<span class="text-[15px] text-gold"> 萬</span></div><div class="text-[13px] text-white/60">人口（2025）</div></div>
+            <div><div class="font-serif text-[30px] font-semibold" data-fig="gdp">45<span class="text-[15px] text-gold"> 億美元</span></div><div class="text-[13px] text-white/60">國內生產總值</div></div>
+            <div><div class="font-serif text-[30px] font-semibold" data-fig="bauxite">5.8<span class="text-[15px] text-gold"> 億噸</span></div><div class="text-[13px] text-white/60">鋁土礦探明蘊藏量</div></div>
           </div>
         </div>
         <div class="rounded-xl border border-line bg-gold-tint p-6">
@@ -1033,6 +1033,29 @@ tailwind.config = {
     });
     var hides = document.querySelectorAll('[data-i18n-hide]');
     var origTitle = document.title;
+    // Key Figures: natural number formats per language
+    var FIG = {
+      en: {
+        forest: '93%',
+        population: '657,000',
+        gdp: 'US$4.5<span class="text-[15px] text-gold"> billion</span>',
+        bauxite: '580<span class="text-[15px] text-gold"> million tonnes</span>'
+      },
+      nl: {
+        forest: '93%',
+        population: '657.000',
+        gdp: 'US$ 4,5<span class="text-[15px] text-gold"> miljard</span>',
+        bauxite: '580<span class="text-[15px] text-gold"> miljoen ton</span>'
+      }
+    };
+    var figs = [].map.call(document.querySelectorAll('[data-fig]'), function (el) {
+      return { el: el, orig: el.innerHTML, key: el.getAttribute('data-fig') };
+    });
+    function applyFigs(lang) {
+      figs.forEach(function (f) {
+        f.el.innerHTML = (lang === 'zh' || !FIG[lang] || !FIG[lang][f.key]) ? f.orig : FIG[lang][f.key];
+      });
+    }
     function tr(lang, src) { return lang === 'zh' ? src : ((DICT[lang] && DICT[lang][src]) || src); }
     function apply(lang) {
       if (!HTML_LANG[lang]) lang = 'zh';
@@ -1044,6 +1067,7 @@ tailwind.config = {
       hides.forEach(function (el) { el.style.display = lang === 'zh' ? '' : 'none'; });
       document.title = lang === 'zh' ? origTitle : DICT[lang].__title;
       document.documentElement.lang = HTML_LANG[lang];
+      applyFigs(lang);
       document.querySelectorAll('.lang-btn').forEach(function (b) {
         var on = b.getAttribute('data-lang') === lang;
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
