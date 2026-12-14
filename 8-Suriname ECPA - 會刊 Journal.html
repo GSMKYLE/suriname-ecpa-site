@@ -81,6 +81,12 @@ tailwind.config = {
       <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="hover:text-forest">媒體中心</a>
       <span class="h-3 w-px bg-line"></span>
       <button id="print-btn" type="button" class="flex items-center gap-1.5 hover:text-forest"><i class="fa-solid fa-print text-[12px]"></i>列印會刊</button>
+      <span class="h-3 w-px bg-line"></span>
+      <div id="lang-switch" class="flex items-center gap-1 font-medium" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
     </div>
   </div>
 </div>
@@ -130,6 +136,11 @@ tailwind.config = {
       <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" aria-current="page" class="rounded bg-canvas px-3 py-2 text-forest">會刊 2026</a>
       <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="rounded px-3 py-2">聯絡我們</a>
       <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="mt-2 rounded-md bg-crimson px-3 py-2.5 text-center text-white">加入會員</a>
+      <div id="lang-switch-mobile" class="mt-3 flex items-center justify-center gap-2 text-[14px] font-medium text-slate2" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
     </div>
   </div>
 </header>
@@ -997,6 +1008,7 @@ tailwind.config = {
   </div>
 </footer>
 
+<script src="assets/journal-i18n.js"></script>
 <script>
   document.getElementById('menu-btn').addEventListener('click', function () {
     document.getElementById('mobile-menu').classList.toggle('hidden');
@@ -1004,6 +1016,46 @@ tailwind.config = {
   document.getElementById('print-btn').addEventListener('click', function () {
     window.print();
   });
+
+  // ---------- i18n: 繁中 / EN / NL ----------
+  (function () {
+    var DICT = window.ECPA_JOURNAL_DICT;
+    var HTML_LANG = { zh: 'zh-Hant', en: 'en', nl: 'nl' };
+    var textNodes = [], attrs = [], node;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = n.parentElement;
+      return (!p || p.closest('script, style, [data-i18n-skip]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    } });
+    while ((node = walker.nextNode())) textNodes.push({ node: node, orig: node.nodeValue });
+    document.querySelectorAll('[placeholder], [aria-label]').forEach(function (el) {
+      ['placeholder', 'aria-label'].forEach(function (a) { if (el.hasAttribute(a)) attrs.push({ el: el, attr: a, orig: el.getAttribute(a) }); });
+    });
+    var hides = document.querySelectorAll('[data-i18n-hide]');
+    var origTitle = document.title;
+    function tr(lang, src) { return lang === 'zh' ? src : ((DICT[lang] && DICT[lang][src]) || src); }
+    function apply(lang) {
+      if (!HTML_LANG[lang]) lang = 'zh';
+      textNodes.forEach(function (o) {
+        var key = o.orig.trim(), out = tr(lang, key);
+        o.node.nodeValue = out === key ? o.orig : o.orig.match(/^\s*/)[0] + out + o.orig.match(/\s*$/)[0];
+      });
+      attrs.forEach(function (o) { o.el.setAttribute(o.attr, tr(lang, o.orig)); });
+      hides.forEach(function (el) { el.style.display = lang === 'zh' ? '' : 'none'; });
+      document.title = lang === 'zh' ? origTitle : DICT[lang].__title;
+      document.documentElement.lang = HTML_LANG[lang];
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.className = 'lang-btn rounded border px-2 py-0.5 ' + (on ? 'border-line bg-white text-forest' : 'border-transparent hover:text-forest');
+      });
+      try { localStorage.setItem('ecpa-lang', lang); } catch (e) {}
+    }
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); }); });
+    var saved = 'zh';
+    try { saved = localStorage.getItem('ecpa-lang') || 'zh'; } catch (e) {}
+    if (saved !== 'zh') apply(saved);
+  })();
 </script>
 <script src="assets/nav.js" defer></script>
 </body>
