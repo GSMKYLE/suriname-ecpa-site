@@ -847,9 +847,9 @@ tailwind.config = {
     </div>
 
     <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">2024 年雙邊貿易額</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest">4.24<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 10.4%</div></div>
-      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">中國出口</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest">3.63<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 10.2%</div></div>
-      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">中國進口</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest">0.61<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 11.8%</div></div>
+      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">2024 年雙邊貿易額</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest" data-fig="trade-total">4.24<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 10.4%</div></div>
+      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">中國出口</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest" data-fig="trade-export">3.63<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 10.2%</div></div>
+      <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">中國進口</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest" data-fig="trade-import">0.61<span class="text-[14px]"> 億美元</span></div><div class="mt-1 text-[12px] text-slate2">同比增長 11.8%</div></div>
       <div class="rounded-xl border border-line bg-white p-6"><div class="text-[13px] text-slate2">佔蘇進出口總額</div><div class="mt-2 font-serif text-[26px] font-semibold text-forest">10.02<span class="text-[14px]">%</span></div><div class="mt-1 text-[12px] text-slate2">中蘇貿易比重</div></div>
     </div>
 
@@ -1039,13 +1039,19 @@ tailwind.config = {
         forest: '93%',
         population: '657,000',
         gdp: 'US$4.5<span class="text-[15px] text-gold"> billion</span>',
-        bauxite: '580<span class="text-[15px] text-gold"> million tonnes</span>'
+        bauxite: '580<span class="text-[15px] text-gold"> million tonnes</span>',
+        'trade-total': 'US$424<span class="text-[14px]"> million</span>',
+        'trade-export': 'US$363<span class="text-[14px]"> million</span>',
+        'trade-import': 'US$61<span class="text-[14px]"> million</span>'
       },
       nl: {
         forest: '93%',
         population: '657.000',
         gdp: 'US$ 4,5<span class="text-[15px] text-gold"> miljard</span>',
-        bauxite: '580<span class="text-[15px] text-gold"> miljoen ton</span>'
+        bauxite: '580<span class="text-[15px] text-gold"> miljoen ton</span>',
+        'trade-total': 'US$ 424<span class="text-[14px]"> miljoen</span>',
+        'trade-export': 'US$ 363<span class="text-[14px]"> miljoen</span>',
+        'trade-import': 'US$ 61<span class="text-[14px]"> miljoen</span>'
       }
     };
     var figs = [].map.call(document.querySelectorAll('[data-fig]'), function (el) {
