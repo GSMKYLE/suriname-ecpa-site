@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <script>
+        window.FontAwesomeConfig = {
+          autoReplaceSvg: 'nest'
+        };
+      </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>首頁｜蘇里南共和國經濟文化促進會</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        canvas: '#F6F8F7',
+        forest: { DEFAULT: '#1B5E3A', light: '#2A7A4F' },
+        emerald: { deep: '#103823' },
+        ink: '#17201B',
+        slate2: '#526058',
+        line: '#E3E8E5',
+        gold: { DEFAULT: '#D4AF37', tint: '#FDF8E7', dark: '#A8871F' },
+        crimson: { DEFAULT: '#B40A2D', hover: '#8F0824' },
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', '"Noto Serif TC"', 'serif'],
+        sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(16,56,35,0.04), 0 8px 24px -8px rgba(16,56,35,0.10)',
+        lift: '0 2px 4px rgba(16,56,35,0.05), 0 20px 40px -16px rgba(16,56,35,0.20)',
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-size: 16px; line-height: 1.65; overflow-wrap: break-word; }
+  @media (max-width: 639px) { body { hyphens: auto; } }
+  .eyebrow { letter-spacing: .18em; }
+  #main-nav .group.open > div { visibility: visible; opacity: 1; }
+</style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+<!-- Flag-inspired diplomatic stripe -->
+<div id="flag-stripe" class="flex h-[3px] w-full">
+  <div class="flex-[3] bg-forest"></div>
+  <div class="flex-1 bg-white"></div>
+  <div class="flex-[2] bg-crimson"></div>
+  <div class="flex-1 bg-white"></div>
+  <div class="flex-[3] bg-forest"></div>
+</div>
+
+<!-- Utility bar -->
+<div id="utility-bar" class="hidden border-b border-line bg-canvas md:block">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between px-6 py-2 text-[13px] text-slate2 lg:px-8">
+    <div class="flex items-center gap-6">
+      <span class="flex items-center gap-2"><i class="fa-regular fa-envelope text-forest"></i>info@aiccdc1.org</span>
+      <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[11px] text-forest"></i>+852 2332 9282</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="hover:text-forest">媒體中心</a>
+      <span class="h-3 w-px bg-line"></span>
+      <div id="lang-switch" class="flex items-center gap-1 font-medium" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header id="header" class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-6 px-6 py-4 lg:px-8">
+    <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" id="logo" class="flex min-w-0 items-center gap-3">
+      <div class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-forest">
+        <div class="absolute inset-[5px] rounded-full border border-gold/60"></div>
+        <i class="fa-solid fa-star text-[15px] text-gold"></i>
+      </div>
+      <div class="flex min-h-[55px] min-w-0 flex-col justify-center leading-tight">
+        <div class="font-['Noto_Serif_TC'] text-[15px] font-semibold tracking-wide text-ink sm:text-[17px]">蘇里南共和國經濟文化促進會</div>
+        <div class="max-w-[200px] whitespace-normal text-[10px] font-medium uppercase tracking-[0.08em] text-slate2 sm:max-w-none sm:whitespace-nowrap">Suriname Economic &amp; Cultural Promotion Assn.</div>
+      </div>
+    </a>
+    <nav id="main-nav" class="hidden items-center gap-0.5 whitespace-nowrap text-[15px] font-medium text-ink xl:flex">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" aria-current="page" class="relative whitespace-nowrap px-3 py-2 text-forest after:absolute after:inset-x-3 after:-bottom-[17px] after:h-[2px] after:bg-gold">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="flex items-center gap-1.5 whitespace-nowrap px-3 py-2 hover:text-forest">經貿合作 <i class="fa-solid fa-chevron-down text-[10px] text-slate2"></i></a>
+      <div class="group relative">
+        <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="flex items-center gap-1.5 whitespace-nowrap px-3 py-2 hover:text-forest">文化交流 <i class="fa-solid fa-chevron-down text-[10px] text-slate2"></i></a>
+        <div class="invisible absolute left-0 top-full z-50 w-[180px] rounded-lg border border-line bg-white p-1.5 opacity-0 shadow-soft transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">文化交流</a>
+          <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">認識蘇里南</a>
+        </div>
+      </div>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">聯絡我們</a>
+    </nav>
+    <div class="flex shrink-0 items-center gap-3">
+      <button class="hidden h-10 w-10 items-center justify-center rounded-full border border-line text-slate2 hover:border-forest hover:text-forest md:flex" aria-label="搜尋"><i class="fa-solid fa-magnifying-glass text-sm"></i></button>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hidden whitespace-nowrap rounded-md bg-crimson px-5 py-2.5 text-[14px] font-semibold text-white transition hover:bg-crimson-hover sm:inline-flex">加入會員</a>
+      <button id="menu-btn" class="flex h-10 w-10 items-center justify-center rounded-md border border-line xl:hidden" aria-label="選單"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-line bg-white px-6 py-4 xl:hidden">
+    <div class="grid gap-1 text-[15px] font-medium">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" aria-current="page" class="rounded bg-canvas px-3 py-2 text-forest">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="rounded px-3 py-2">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="rounded px-3 py-2">經貿合作</a>
+      <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="rounded px-3 py-2">文化交流</a>
+      <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="rounded px-3 py-2 pl-6 text-[14px] text-slate2"><span class="mr-1.5 text-slate2/70">↳</span>認識蘇里南</a>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="rounded px-3 py-2">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="rounded px-3 py-2">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="rounded px-3 py-2">聯絡我們</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="mt-2 rounded-md bg-crimson px-3 py-2.5 text-center text-white">加入會員</a>
+      <div id="lang-switch-mobile" class="mt-3 flex items-center justify-center gap-2 text-[14px] font-medium text-slate2" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="hero" class="relative overflow-hidden bg-emerald-deep">
+  <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_b8565929a5_0cec5c9bce0d29f3.png" alt="帕拉馬利博歷史城區" class="absolute inset-0 h-full w-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-emerald-deep via-emerald-deep/85 to-emerald-deep/20"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/70 via-transparent to-transparent"></div>
+
+  <div class="relative mx-auto w-full max-w-[1280px] px-6 pb-16 pt-20 lg:px-8 lg:pb-20 lg:pt-28">
+    <div class="max-w-[680px]">
+      <div class="mb-7 flex items-center gap-3">
+        <span class="h-px w-10 bg-gold"></span>
+        <span class="eyebrow text-[12px] font-semibold uppercase text-gold">Bridging Hong Kong &amp; Suriname</span>
+      </div>
+      <h1 class="font-['Noto_Serif_TC'] text-[40px] font-semibold leading-[1.25] text-white sm:text-[52px] lg:text-[60px]">
+        連結香港與蘇里南<br>共創經貿與文化<span class="text-gold">新篇章</span>
+      </h1>
+      <p class="mt-7 max-w-[560px] text-[17px] leading-[1.8] text-white/80">
+        本會以「經貿互通、文化共融、友誼長存、共創繁榮」為核心理念，推動中國內地、香港與蘇里南的經貿投資合作，搭建官方溝通與民間交流的常態平台。
+      </p>
+      <div class="mt-10 flex flex-wrap items-center gap-4">
+        <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="inline-flex items-center gap-2.5 rounded-md bg-crimson px-7 py-3.5 text-[15px] font-semibold text-white shadow-lg shadow-black/20 transition hover:bg-crimson-hover">
+          探索投資商機 <i class="fa-solid fa-arrow-right text-[13px]"></i>
+        </a>
+        <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="inline-flex items-center gap-2.5 rounded-md border border-white/30 bg-white/5 px-7 py-3.5 text-[15px] font-semibold text-white backdrop-blur transition hover:border-gold hover:text-gold">
+          <i class="fa-regular fa-circle-play"></i> 認識本會
+        </a>
+      </div>
+    </div>
+
+    <div id="hero-stats" class="mt-20 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/15 bg-white/10 backdrop-blur-md lg:grid-cols-4">
+      <div class="bg-emerald-deep/40 px-6 py-6">
+        <div class="font-serif text-[34px] font-semibold text-white">50<span class="text-gold"></span></div>
+        <div class="mt-1 text-[14px] text-white/70">中蘇建交週年</div>
+      </div>
+      <div class="bg-emerald-deep/40 px-6 py-6">
+        <div class="font-serif text-[34px] font-semibold text-white">5<span class="text-gold"></span></div>
+        <div class="mt-1 text-[14px] text-white/70">本會宗旨</div>
+      </div>
+      <div class="bg-emerald-deep/40 px-6 py-6">
+        <div class="font-serif text-[34px] font-semibold text-white">6<span class="text-gold"></span></div>
+        <div class="mt-1 text-[14px] text-white/70">重點合作領域</div>
+      </div>
+      <div class="bg-emerald-deep/40 px-6 py-6">
+        <div class="font-serif text-[34px] font-semibold text-white">93</div>
+        <div class="mt-1 text-[14px] text-white/70">森林覆蓋率 %</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick access -->
+<section id="quick-access" class="border-b border-line bg-white">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 divide-y divide-line px-6 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x lg:px-8">
+    <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="group flex items-center gap-4 py-6 lg:px-6 lg:first:pl-0">
+      <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-canvas text-forest group-hover:bg-forest group-hover:text-white transition"><i class="fa-regular fa-file-lines"></i></div>
+      <div><div class="font-semibold">簽證與入境資訊</div><div class="text-[13px] text-slate2" data-i18n-hide>Visa &amp; Entry</div></div>
+    </a>
+    <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="group flex items-center gap-4 py-6 lg:px-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-canvas text-forest group-hover:bg-forest group-hover:text-white transition"><i class="fa-regular fa-handshake"></i></div>
+      <div><div class="font-semibold">商機媒合申請</div><div class="text-[13px] text-slate2" data-i18n-hide>Business Matching</div></div>
+    </a>
+    <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="group flex items-center gap-4 py-6 lg:px-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-canvas text-forest group-hover:bg-forest group-hover:text-white transition"><i class="fa-solid fa-chart-line"></i></div>
+      <div><div class="font-semibold">市場研究報告</div><div class="text-[13px] text-slate2" data-i18n-hide>Market Insights</div></div>
+    </a>
+    <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="group flex items-center gap-4 py-6 lg:px-6">
+      <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-canvas text-forest group-hover:bg-forest group-hover:text-white transition"><i class="fa-regular fa-calendar"></i></div>
+      <div><div class="font-semibold">活動報名</div><div class="text-[13px] text-slate2" data-i18n-hide>Events Registration</div></div>
+    </a>
+  </div>
+</section>
+
+<!-- About / mission -->
+<section id="about" class="bg-white py-24 lg:py-28">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-14 px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+    <div id="about-media" class="relative lg:col-span-5">
+      <div class="overflow-hidden rounded-xl">
+        <img src="assets/about-hero-hk.png" alt="雙邊經貿會議" class="aspect-[4/5] w-full object-cover">
+      </div>
+      <div class="absolute -bottom-8 -right-4 hidden w-[260px] rounded-xl border border-line bg-white p-6 shadow-lift sm:block lg:-right-10">
+        <div class="mb-3 flex items-center gap-2">
+          <i class="fa-solid fa-award text-gold"></i>
+          <span class="eyebrow text-[11px] font-semibold uppercase text-gold-dark">Est. 2026</span>
+        </div>
+        <p class="font-['Noto_Serif_TC'] text-[17px] font-semibold leading-snug">創會元年<br>2026</p>
+        <p class="mt-2 text-[13px] leading-relaxed text-slate2">本會於中蘇建交五十週年成立，以務實對接推動項目落地。</p>
+      </div>
+    </div>
+    <div class="lg:col-span-7">
+      <div class="mb-5 flex items-center gap-3">
+        <span class="h-px w-8 bg-gold"></span>
+        <span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">About the Association</span>
+      </div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">以信任為基礎，<br>打造兩國合作的長期平台</h2>
+      <p class="mt-6 max-w-[620px] text-[17px] text-slate2">蘇里南共和國經濟文化促進會為香港註冊非牟利社團，由企業家、專業人士與僑界代表共同發起，協助會員對接蘇里南政府部門與業界，推動項目落地。</p>
+
+      <div id="pillars" class="mt-10 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-line bg-white p-6 transition hover:border-forest/30 hover:shadow-soft">
+          <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-scale-balanced"></i></div>
+          <h3 class="text-[17px] font-semibold">經濟合作</h3>
+          <p class="mt-2 text-[14px] leading-relaxed text-slate2">推動雙邊貿易、投資與基建項目對接。</p>
+        </div>
+        <div class="rounded-xl border border-line bg-white p-6 transition hover:border-forest/30 hover:shadow-soft">
+          <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-masks-theater"></i></div>
+          <h3 class="text-[17px] font-semibold">文化交流</h3>
+          <p class="mt-2 text-[14px] leading-relaxed text-slate2">介紹蘇里南歷史國情與多元文化。</p>
+        </div>
+        <div class="rounded-xl border border-line bg-white p-6 transition hover:border-forest/30 hover:shadow-soft">
+          <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="text-[17px] font-semibold">搭建平台</h3>
+          <p class="mt-2 text-[14px] leading-relaxed text-slate2">官方溝通、民間交流與資源共享的常態機制。</p>
+        </div>
+      </div>
+
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="mt-10 inline-flex items-center gap-2 border-b-2 border-gold pb-1 text-[15px] font-semibold text-forest hover:text-ink">了解本會宗旨與組織 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- Investment sectors -->
+<section id="sectors" class="bg-canvas py-24 lg:py-28">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div class="max-w-[640px]">
+        <div class="mb-5 flex items-center gap-3">
+          <span class="h-px w-8 bg-gold"></span>
+          <span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Economic Cooperation</span>
+        </div>
+        <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">重點合作產業</h2>
+        <p class="mt-4 text-[17px] text-slate2">蘇里南擁有豐富天然資源與戰略區位，為進入南美洲與加勒比海共同體（CARICOM）市場之門戶。</p>
+      </div>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="inline-flex shrink-0 items-center gap-2 rounded-md border border-line bg-white px-5 py-3 text-[14px] font-semibold text-forest hover:border-forest">查看完整投資指南 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+    </div>
+
+    <div id="sector-grid" class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-agri" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-wheat-awn"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">01</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">農業與食品加工</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Agribusiness</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">稻米、香蕉與熱帶作物；農業技術、糧食安全與加工合作。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-energy" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-oil-well"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">02</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">能源與礦產</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Energy &amp; Mining</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">近海油氣開發、清潔能源、礦業與電力基建。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-forestry" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-tree"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">03</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">林業與永續發展</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Forestry &amp; Sustainability</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">森林覆蓋率 93%；木材貿易、加工與碳權合作。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-tourism" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-earth-americas"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">04</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">觀光與生態旅遊</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Eco-Tourism</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">世界遺產歷史城區與雨林生態旅遊。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-logistics" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-ship"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">05</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">物流與港口建設</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Logistics &amp; Infrastructure</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">港口、道路、橋樑與區域互聯互通基建。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" id="sector-digital" class="group relative overflow-hidden rounded-xl border border-line bg-white p-8 transition hover:-translate-y-0.5 hover:shadow-lift">
+        <div class="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-gold transition group-hover:scale-y-100"></div>
+        <div class="flex items-start justify-between">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-microchip"></i></div>
+          <span class="font-serif text-[15px] text-slate2/60">06</span>
+        </div>
+        <h3 class="mt-6 text-[20px] font-semibold">數字與藍色經濟</h3>
+        <p class="mt-1 text-[12px] font-medium uppercase tracking-[0.12em] text-slate2" data-i18n-hide>Digital &amp; Health Tech</p>
+        <p class="mt-4 text-[15px] leading-relaxed text-slate2">數字經濟、藍色經濟與智慧城市合作。</p>
+        <span class="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">了解更多 <i class="fa-solid fa-arrow-right text-[11px] transition group-hover:translate-x-1"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Suriname at a glance -->
+<section id="glance" class="relative overflow-hidden bg-emerald-deep py-24 text-white lg:py-28">
+  <div class="absolute -right-24 -top-24 h-[420px] w-[420px] rounded-full border border-gold/15"></div>
+  <div class="absolute -right-8 -top-8 h-[260px] w-[260px] rounded-full border border-gold/10"></div>
+  <div class="relative mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-14 px-6 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-4">
+      <div class="mb-5 flex items-center gap-3">
+        <span class="h-px w-8 bg-gold"></span>
+        <span class="eyebrow text-[12px] font-semibold uppercase text-gold">Suriname at a Glance</span>
+      </div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">認識蘇里南</h2>
+      <p class="mt-5 text-[17px] text-white/70">位於南美洲東北岸，融合原住民、非裔、印度裔、爪哇裔、華裔與歐洲文化，是全球最具多元族群特色的國家之一。</p>
+      <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="mt-8 inline-flex items-center gap-2 rounded-md border border-white/25 px-5 py-3 text-[14px] font-semibold hover:border-gold hover:text-gold">國家概況 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+    </div>
+    <div id="glance-grid" class="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/10 lg:col-span-8 md:grid-cols-3">
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-landmark text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">首都</div>
+        <div class="mt-1 text-[20px] font-semibold">帕拉馬利博</div>
+        <div class="text-[13px] text-white/50" data-i18n-hide>Paramaribo</div>
+      </div>
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-leaf text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">森林覆蓋率</div>
+        <div class="mt-1 font-serif text-[30px] font-semibold">≈ 93%</div>
+      </div>
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-users text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">人口</div>
+        <div class="mt-1 font-serif text-[30px] font-semibold">65.7 萬</div>
+      </div>
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-language text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">官方語言</div>
+        <div class="mt-1 text-[20px] font-semibold">荷蘭語</div>
+        <div class="text-[13px] text-white/50">通用 Sranan Tongo</div>
+      </div>
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-building-columns text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">國內生產總值</div>
+        <div class="mt-1 text-[20px] font-semibold">45 億美元</div>
+        <div class="text-[13px] text-white/50">2025 年，IMF 資料</div>
+      </div>
+      <div class="bg-emerald-deep p-7">
+        <i class="fa-solid fa-coins text-gold"></i>
+        <div class="mt-5 text-[13px] text-white/60">貨幣</div>
+        <div class="mt-1 text-[20px] font-semibold">蘇里南元</div>
+        <div class="text-[13px] text-white/50">SRD</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- News & Events -->
+<section id="news-events" class="bg-white py-24 lg:py-28">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div>
+        <div class="mb-5 flex items-center gap-3">
+          <span class="h-px w-8 bg-gold"></span>
+          <span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Newsroom</span>
+        </div>
+        <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">最新消息與活動</h2>
+      </div>
+      <div id="news-tabs" class="flex flex-wrap gap-1 rounded-full border border-line bg-canvas p-1 text-[14px] font-medium">
+        <button class="whitespace-nowrap rounded-full bg-white px-5 py-2 text-forest shadow-sm">全部</button>
+        <button class="whitespace-nowrap rounded-full px-5 py-2 text-slate2 hover:text-forest">經貿</button>
+        <button class="whitespace-nowrap rounded-full px-5 py-2 text-slate2 hover:text-forest">文化</button>
+        <button class="whitespace-nowrap rounded-full px-5 py-2 text-slate2 hover:text-forest">公告</button>
+      </div>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-12">
+      <!-- News -->
+      <div id="news-list" class="grid gap-8 lg:col-span-8 md:grid-cols-2">
+        <article id="news-featured" class="group md:col-span-2">
+          <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="grid overflow-hidden rounded-xl border border-line bg-white transition hover:shadow-lift md:grid-cols-2">
+            <div class="overflow-hidden">
+              <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_0b4a00c299_a04492a005850a12.png" alt="港蘇經貿論壇" class="aspect-[4/3] h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]">
+            </div>
+            <div class="flex flex-col p-8">
+              <div class="flex items-center gap-3 text-[13px]">
+                <span class="rounded bg-forest/10 px-2.5 py-1 font-semibold text-forest">經貿合作</span>
+                <span class="text-slate2">2026.06</span>
+              </div>
+              <h3 class="mt-4 font-['Noto_Serif_TC'] text-[22px] font-semibold leading-snug group-hover:text-forest">本會出席澳門第 17 屆國際基建投資論壇，與蘇里南部長會面</h3>
+              <p class="mt-3 text-[15px] leading-relaxed text-slate2">與中國外交部拉美司張潤司長及蘇里南公共工程與空間規劃部部長曾錦榮交流。</p>
+              <span class="mt-auto pt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-forest">閱讀全文 <i class="fa-solid fa-arrow-right text-[11px]"></i></span>
+            </div>
+          </a>
+        </article>
+        <article id="news-2" class="group">
+          <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="block">
+            <div class="overflow-hidden rounded-xl">
+              <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_56b2d4ee66_7263c4c6050a7464.png" alt="文化展覽" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-[1.03]">
+            </div>
+            <div class="mt-5 flex items-center gap-3 text-[13px]">
+              <span class="rounded bg-gold-tint px-2.5 py-1 font-semibold text-gold-dark">文化交流</span>
+              <span class="text-slate2">2026.08</span>
+            </div>
+            <h3 class="mt-3 text-[18px] font-semibold leading-snug group-hover:text-forest">代表團赴蘇里南展開十日考察，四度獲部長接見</h3>
+          </a>
+        </article>
+        <article id="news-3" class="group">
+          <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="block">
+            <div class="overflow-hidden rounded-xl">
+              <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_550ff8c912_2e5120ee2c4228f9.png" alt="農業考察團" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-[1.03]">
+            </div>
+            <div class="mt-5 flex items-center gap-3 text-[13px]">
+              <span class="rounded bg-canvas px-2.5 py-1 font-semibold text-slate2">公告</span>
+              <span class="text-slate2">2026.09.21</span>
+            </div>
+            <h3 class="mt-3 text-[18px] font-semibold leading-snug group-hover:text-forest">蘇里南部長與華為代表訪港，與國信證券會談融資</h3>
+          </a>
+        </article>
+      </div>
+
+      <!-- Events -->
+      <aside id="events" class="lg:col-span-4">
+        <div class="rounded-xl border border-line bg-canvas p-7">
+          <div class="flex items-center justify-between">
+            <h3 class="text-[18px] font-semibold">近期活動</h3>
+            <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="text-[13px] font-semibold text-forest hover:underline">活動行事曆</a>
+          </div>
+          <div class="mt-6 space-y-3">
+            <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" id="event-1" class="group flex gap-4 rounded-lg border border-line bg-white p-4 transition hover:border-forest/40">
+              <div class="flex w-14 shrink-0 flex-col items-center justify-center rounded-md bg-forest py-2 text-white">
+                <span class="text-[11px] uppercase tracking-wider text-white/70">Sep</span>
+                <span class="font-serif text-[22px] font-semibold leading-none">18</span>
+              </div>
+              <div class="min-w-0">
+                <span class="inline-block rounded bg-crimson px-2 py-0.5 text-[11px] font-semibold text-white">社區關懷</span>
+                <h4 class="mt-1.5 text-[15px] font-semibold leading-snug group-hover:text-forest">中秋敬老派月餅（乙明邨）</h4>
+                <p class="mt-1 flex items-center gap-1.5 text-[13px] text-slate2"><i class="fa-solid fa-location-dot text-[11px]"></i>陳克勤議員辦事處</p>
+              </div>
+            </a>
+            <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" id="event-2" class="group flex gap-4 rounded-lg border border-line bg-white p-4 transition hover:border-forest/40">
+              <div class="flex w-14 shrink-0 flex-col items-center justify-center rounded-md border border-line bg-white py-2 text-ink">
+                <span class="text-[11px] uppercase tracking-wider text-slate2">Oct</span>
+                <span class="font-serif text-[22px] font-semibold leading-none">17</span>
+              </div>
+              <div class="min-w-0">
+                <h4 class="text-[15px] font-semibold leading-snug group-hover:text-forest">RCEP 第四屆產業合作大會</h4>
+                <p class="mt-1 flex items-center gap-1.5 text-[13px] text-slate2"><i class="fa-solid fa-location-dot text-[11px]"></i>廣東雲浮</p>
+              </div>
+            </a>
+            <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" id="event-3" class="group flex gap-4 rounded-lg border border-line bg-white p-4 transition hover:border-forest/40">
+              <div class="flex w-14 shrink-0 flex-col items-center justify-center rounded-md border border-line bg-white py-2 text-ink">
+                <span class="text-[11px] uppercase tracking-wider text-slate2">Nov</span>
+                <span class="font-serif text-[22px] font-semibold leading-none">05</span>
+              </div>
+              <div class="min-w-0">
+                <h4 class="text-[15px] font-semibold leading-snug group-hover:text-forest">紫荊社 35 週年紀念晚宴</h4>
+                <p class="mt-1 flex items-center gap-1.5 text-[13px] text-slate2"><i class="fa-solid fa-video text-[11px]"></i>香港</p>
+              </div>
+            </a>
+            <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" id="event-4" class="group flex gap-4 rounded-lg border border-line bg-white p-4 transition hover:border-forest/40">
+              <div class="flex w-14 shrink-0 flex-col items-center justify-center rounded-md border border-line bg-white py-2 text-ink">
+                <span class="text-[11px] uppercase tracking-wider text-slate2">Nov</span>
+                <span class="font-serif text-[22px] font-semibold leading-none">25</span>
+              </div>
+              <div class="min-w-0">
+                <h4 class="text-[15px] font-semibold leading-snug group-hover:text-forest">海南林業集團座談</h4>
+                <p class="mt-1 flex items-center gap-1.5 text-[13px] text-slate2"><i class="fa-solid fa-location-dot text-[11px]"></i>海南省海口市</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Culture feature -->
+<section id="culture" class="bg-canvas py-24 lg:py-28">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-14 px-6 lg:grid-cols-2 lg:gap-20 lg:px-8">
+    <div class="order-2 lg:order-1">
+      <div class="mb-5 flex items-center gap-3">
+        <span class="h-px w-8 bg-gold"></span>
+        <span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Cultural Exchange</span>
+      </div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">多元共融的文化之國</h2>
+      <p class="mt-6 text-[17px] text-slate2">從帕拉馬利博的木造殖民建築，到雨林深處的馬倫族工藝，蘇里南的文化地景豐富而獨特。本會透過展演、講座與交流計畫，讓兩地人民彼此認識、相互欣賞。</p>
+      <ul class="mt-8 space-y-4">
+        <li class="flex gap-4">
+          <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-tint text-gold-dark"><i class="fa-solid fa-check text-[11px]"></i></span>
+          <div><div class="font-semibold">藝術展演與節慶推廣</div><p class="text-[15px] text-slate2">引介蘇里南當代藝術、織品與傳統音樂舞蹈來港。</p></div>
+        </li>
+        <li class="flex gap-4">
+          <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-tint text-gold-dark"><i class="fa-solid fa-check text-[11px]"></i></span>
+          <div><div class="font-semibold">華僑社群連結</div><p class="text-[15px] text-slate2">與蘇里南華人僑團互訪，深化僑界聯繫。</p></div>
+        </li>
+        <li class="flex gap-4">
+          <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold-tint text-gold-dark"><i class="fa-solid fa-check text-[11px]"></i></span>
+          <div><div class="font-semibold">教育與青年交流</div><p class="text-[15px] text-slate2">推動兩地大學與青年互訪交流。</p></div>
+        </li>
+      </ul>
+      <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="mt-10 inline-flex items-center gap-2 rounded-md bg-forest px-6 py-3.5 text-[15px] font-semibold text-white hover:bg-emerald-deep">探索文化交流計畫 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+    </div>
+    <div id="culture-media" class="relative order-1 lg:order-2">
+      <div class="grid grid-cols-5 gap-4">
+        <div class="col-span-3 overflow-hidden rounded-xl">
+          <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_29dec3bf65_fd91ab94c0392950.png" alt="帕拉馬利博聖彼得保羅主教座堂" class="aspect-[3/4] w-full object-cover">
+        </div>
+        <div class="col-span-2 flex flex-col gap-4 pt-12">
+          <div class="overflow-hidden rounded-xl">
+            <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_15b62e510d_38db80cd27079f7f.png" alt="蘇里南熱帶雨林" class="aspect-[3/4] w-full object-cover">
+          </div>
+          <div class="rounded-xl border border-line bg-white p-5 shadow-soft">
+            <div class="flex items-center gap-2 text-gold"><i class="fa-solid fa-star text-[12px]"></i><span class="eyebrow text-[10px] font-semibold uppercase text-gold-dark">UNESCO</span></div>
+            <p class="mt-2 text-[14px] font-semibold leading-snug">帕拉馬利博歷史城區<br><span class="font-normal text-slate2">2002 年列入世界遺產</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Partners -->
+<section id="partners" class="border-y border-line bg-white py-14">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <p class="text-center text-[12px] font-semibold uppercase tracking-[0.18em] text-slate2">交流與合作單位 · Partners &amp; Contacts</p>
+    <div class="mt-8 grid grid-cols-2 items-center gap-6 text-slate2/70 sm:grid-cols-3 lg:grid-cols-6">
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-building-columns text-lg"></i>蘇里南公共工程與空間規劃部</div>
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-globe text-lg"></i>蘇里南財政與規劃部</div>
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-seedling text-lg"></i>中國駐蘇里南大使館</div>
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-anchor text-lg"></i>國信證券</div>
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-book-open text-lg"></i>華為蘇里南</div>
+      <div class="flex items-center justify-center gap-2 text-center text-[14px] font-semibold"><i class="fa-solid fa-palette text-lg"></i>海南省林業集團</div>
+    </div>
+  </div>
+</section>
+
+<!-- Membership CTA -->
+<section id="cta" class="bg-white py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="relative overflow-hidden rounded-2xl bg-forest px-8 py-14 lg:px-16 lg:py-16">
+      <div class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-emerald-deep to-transparent"></div>
+      <div class="absolute -right-10 top-1/2 -translate-y-1/2 text-[260px] leading-none text-gold/10"><i class="fa-solid fa-star"></i></div>
+      <div class="absolute left-0 top-0 h-full w-[3px] bg-gold"></div>
+      <div class="relative grid items-center gap-10 lg:grid-cols-2">
+        <div>
+          <span class="eyebrow text-[12px] font-semibold uppercase text-gold">Membership</span>
+          <h2 class="mt-4 font-['Noto_Serif_TC'] text-[30px] font-semibold leading-snug text-white lg:text-[36px]">成為會員，搶先掌握南美洲商機</h2>
+          <p class="mt-4 text-[16px] text-white/75">參與經貿考察團、項目對接、政策資訊與兩地交流活動。</p>
+        </div>
+        <div>
+          <form id="newsletter" class="flex flex-col gap-3 sm:flex-row">
+            <label for="email" class="sr-only">電子郵件</label>
+            <input id="email" type="email" placeholder="輸入您的電子郵件，訂閱電子報" class="h-[52px] w-full rounded-md border border-white/20 bg-white/10 px-5 text-[15px] text-white placeholder:text-white/50 focus:border-gold focus:outline-none">
+            <button type="button" class="h-[52px] shrink-0 rounded-md bg-white px-6 text-[15px] font-semibold text-forest hover:bg-gold-tint">訂閱</button>
+          </form>
+          <div class="mt-5 flex flex-wrap items-center gap-5 text-[14px]">
+            <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="inline-flex items-center gap-2 rounded-md bg-crimson px-6 py-3 font-semibold text-white hover:bg-crimson-hover">申請入會 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+            <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="font-medium text-white/80 underline decoration-gold underline-offset-4 hover:text-white">查看會員權益</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer id="footer" class="bg-emerald-deep text-white/70">
+  <div class="mx-auto w-full max-w-[1280px] px-6 pb-10 pt-20 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-3">
+          <div class="relative flex h-11 w-11 items-center justify-center rounded-full bg-white/10">
+            <div class="absolute inset-[5px] rounded-full border border-gold/50"></div>
+            <i class="fa-solid fa-star text-[15px] text-gold"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-['Noto_Serif_TC'] text-[16px] font-semibold text-white">蘇里南共和國經濟文化促進會</div>
+            <div class="text-[10px] uppercase tracking-[0.14em] text-white/50">Suriname ECPA</div>
+          </div>
+        </div>
+        <p class="mt-6 max-w-[340px] text-[14px] leading-relaxed">促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。</p>
+      </div>
+      <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-5">
+        <div>
+          <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">關於本會</h4>
+          <ul class="mt-5 space-y-3 text-[14px]">
+            <li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">宗旨與沿革</a></li>
+            <li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">組織架構</a></li>
+            <li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">理監事名單</a></li>
+            <li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">年度報告</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">服務項目</h4>
+          <ul class="mt-5 space-y-3 text-[14px]">
+            <li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">投資諮詢</a></li>
+            <li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">商機媒合</a></li>
+            <li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">經貿考察</a></li>
+            <li><a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="hover:text-white">文化活動</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">資源</h4>
+          <ul class="mt-5 space-y-3 text-[14px]">
+            <li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">市場報告</a></li>
+            <li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">法規資訊</a></li>
+            <li><a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="hover:text-white">簽證須知</a></li>
+            <li><a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hover:text-white">常見問題</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="lg:col-span-3">
+        <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">聯絡資訊</h4>
+        <ul class="mt-5 space-y-4 text-[14px]">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-gold/80"></i>香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-gold/80"></i>+852 2332 9282</li>
+          <li class="flex gap-3"><i class="fa-regular fa-envelope mt-1 text-gold/80"></i>info@aiccdc1.org</li>
+          <li class="flex gap-3"><i class="fa-regular fa-clock mt-1 text-gold/80"></i>週一至週五 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-[13px] text-white/50 md:flex-row md:items-center">
+      <p>© 2026 蘇里南共和國經濟文化促進會 Suriname Economic &amp; Cultural Promotion Association. All rights reserved.</p>
+    </div>
+  </div>
+  <div class="flex h-[3px] w-full">
+    <div class="flex-[3] bg-forest"></div>
+    <div class="flex-1 bg-white/80"></div>
+    <div class="flex-[2] bg-crimson"></div>
+    <div class="flex-1 bg-white/80"></div>
+    <div class="flex-[3] bg-forest"></div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click', function () {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+
+  // ---------- i18n: 繁中 / EN / NL ----------
+  (function () {
+    var DICT = {"en":{"__title":"Home | Suriname Economic & Cultural Promotion Association","首頁｜蘇里南共和國經濟文化促進會":"Home | Suriname Economic & Cultural Promotion Association","媒體中心":"Media Center","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economic & Cultural Promotion Association","首頁":"Home","關於本會":"About Us","經貿合作":"Trade","文化交流":"Culture","認識蘇里南":"Suriname","最新消息":"News","會刊 2026":"Journal 2026","聯絡我們":"Contact","加入會員":"Join Us","連結香港與蘇里南":"Connecting Hong Kong & Suriname","共創經貿與文化":"— a new chapter in","新篇章":"trade & culture","本會以「經貿互通、文化共融、友誼長存、共創繁榮」為核心理念，推動中國內地、香港與蘇里南的經貿投資合作，搭建官方溝通與民間交流的常態平台。":"Our core idea is trade connectivity, cultural inclusion, lasting friendship and shared prosperity. We promote trade and investment between Mainland China, Hong Kong and Suriname, and build a regular platform for official dialogue and people-to-people exchange.","探索投資商機":"Explore opportunities","認識本會":"About ECPA","中蘇建交週年":"Years of China–Suriname ties","本會宗旨":"Our mission","重點合作領域":"Key cooperation areas","森林覆蓋率 %":"Forest cover %","簽證與入境資訊":"Visa & Entry","商機媒合申請":"Business Matching Request","市場研究報告":"Market Research Reports","活動報名":"Event Registration","創會元年":"Founding year","本會於中蘇建交五十週年成立，以務實對接推動項目落地。":"Founded in the 50th year of China–Suriname ties, we turn cooperation into real projects.","以信任為基礎，":"Built on trust:","打造兩國合作的長期平台":"a lasting platform for cooperation","蘇里南共和國經濟文化促進會為香港註冊非牟利社團，由企業家、專業人士與僑界代表共同發起，協助會員對接蘇里南政府部門與業界，推動項目落地。":"The Suriname Economic & Cultural Promotion Association is a non-profit society registered in Hong Kong. Entrepreneurs, professionals and community representatives founded it. We help members reach Surinamese government departments and businesses and get projects off the ground.","經濟合作":"Economic Cooperation","推動雙邊貿易、投資與基建項目對接。":"Match trade, investment and infrastructure projects.","介紹蘇里南歷史國情與多元文化。":"Present Suriname's history, society and diverse culture.","搭建平台":"Build a platform","官方溝通、民間交流與資源共享的常態機制。":"A regular mechanism for official dialogue, people-to-people exchange and shared resources.","了解本會宗旨與組織":"Our mission & organization","重點合作產業":"Key Sectors","蘇里南擁有豐富天然資源與戰略區位，為進入南美洲與加勒比海共同體（CARICOM）市場之門戶。":"With rich natural resources and a strategic location, Suriname is a gateway to South America and CARICOM.","查看完整投資指南":"View the full investment guide","農業與食品加工":"Agriculture & Food Processing","稻米、香蕉與熱帶作物；農業技術、糧食安全與加工合作。":"Rice, bananas and tropical crops; farming technology, food security and processing.","了解更多":"Learn more","能源與礦產":"Energy & Mining","近海油氣開發、清潔能源、礦業與電力基建。":"Offshore oil and gas, clean energy, mining and power infrastructure.","林業與永續發展":"Forestry & Sustainability","森林覆蓋率 93%；木材貿易、加工與碳權合作。":"93% forest cover; timber trade, processing and carbon credits.","觀光與生態旅遊":"Tourism & Eco-Tourism","世界遺產歷史城區與雨林生態旅遊。":"A World Heritage city centre and rainforest eco-tourism.","物流與港口建設":"Logistics & Ports","港口、道路、橋樑與區域互聯互通基建。":"Ports, roads, bridges and regional connectivity.","數字與藍色經濟":"Digital & Blue Economy","數字經濟、藍色經濟與智慧城市合作。":"Digital economy, blue economy and smart city projects.","位於南美洲東北岸，融合原住民、非裔、印度裔、爪哇裔、華裔與歐洲文化，是全球最具多元族群特色的國家之一。":"On South America's northeast coast, blending Indigenous, African, Indian, Javanese, Chinese and European cultures — one of the world's most diverse nations.","國家概況":"Country Profile","首都":"Capital","帕拉馬利博":"Paramaribo","森林覆蓋率":"Forest cover","人口":"Population","65.7 萬":"657,000","官方語言":"Official language","荷蘭語":"Dutch","通用 Sranan Tongo":"Sranan Tongo widely spoken","國內生產總值":"GDP","45 億美元":"US$4.5 billion","2025 年，IMF 資料":"2025, IMF data","貨幣":"Currency","蘇里南元":"Surinamese dollar","最新消息與活動":"News & Events","全部":"All","經貿":"Trade","文化":"Culture","公告":"Notice","本會出席澳門第 17 屆國際基建投資論壇，與蘇里南部長會面":"ECPA joins the 17th Macau International Infrastructure Investment Forum and meets the Surinamese Minister","與中國外交部拉美司張潤司長及蘇里南公共工程與空間規劃部部長曾錦榮交流。":"Met Mr Zhang Run, Director-General of the Latin America and Caribbean Department of China's Ministry of Foreign Affairs, and Mr Tsang Kam Wing, Minister of Public Works and Spatial Planning of Suriname.","閱讀全文":"Read more","代表團赴蘇里南展開十日考察，四度獲部長接見":"Delegation spends ten days in Suriname and meets the Minister four times","蘇里南部長與華為代表訪港，與國信證券會談融資":"Surinamese Minister and Huawei visit Hong Kong for financing talks with Guosen Securities","近期活動":"Upcoming Events","活動行事曆":"Event calendar","社區關懷":"Community care","中秋敬老派月餅（乙明邨）":"Mid-Autumn mooncakes for seniors (Yat Ming Estate)","陳克勤議員辦事處":"Office of Legislative Councillor Chan Hak-kan","RCEP 第四屆產業合作大會":"4th RCEP Industrial Cooperation Conference","廣東雲浮":"Yunfu, Guangdong","紫荊社 35 週年紀念晚宴":"Bauhinia Society 35th anniversary dinner","香港":"Hong Kong","海南林業集團座談":"Hainan Forestry Group roundtable","海南省海口市":"Haikou, Hainan","多元共融的文化之國":"A Nation of Many Cultures","從帕拉馬利博的木造殖民建築，到雨林深處的馬倫族工藝，蘇里南的文化地景豐富而獨特。本會透過展演、講座與交流計畫，讓兩地人民彼此認識、相互欣賞。":"From Paramaribo's wooden colonial buildings to Maroon crafts deep in the rainforest, Suriname's cultural landscape is rich and unique. Through performances, talks and exchanges, we help people from both countries know and appreciate each other.","藝術展演與節慶推廣":"Arts & festivals","引介蘇里南當代藝術、織品與傳統音樂舞蹈來港。":"Bring Surinamese contemporary art, textiles, music and dance to Hong Kong.","華僑社群連結":"Overseas Chinese community","與蘇里南華人僑團互訪，深化僑界聯繫。":"Exchange visits with Chinese community groups in Suriname to strengthen ties.","教育與青年交流":"Education & youth exchange","推動兩地大學與青年互訪交流。":"University and youth exchange visits in both directions.","探索文化交流計畫":"Explore cultural programs","帕拉馬利博歷史城區":"Historic Inner City of Paramaribo","2002 年列入世界遺產":"World Heritage since 2002","交流與合作單位 · Partners & Contacts":"Partners & Contacts","蘇里南公共工程與空間規劃部":"Ministry of Public Works and Spatial Planning of Suriname","蘇里南財政與規劃部":"Ministry of Finance and Planning of Suriname","中國駐蘇里南大使館":"Embassy of China in Suriname","國信證券":"Guosen Securities","華為蘇里南":"Huawei Suriname","海南省林業集團":"Hainan Forestry Group","成為會員，搶先掌握南美洲商機":"Become a member and get ahead in South America","參與經貿考察團、項目對接、政策資訊與兩地交流活動。":"Join trade missions, project matching, policy briefings and exchange events.","電子郵件":"Email","訂閱":"Subscribe","申請入會":"Apply for membership","查看會員權益":"View member benefits","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Promoting trade, investment, cultural and educational exchange between Mainland China, Hong Kong and the Republic of Suriname, and building a regular platform for official dialogue and private-sector cooperation.","宗旨與沿革":"Mission & History","組織架構":"Organization","理監事名單":"Board Members","年度報告":"Annual Reports","服務項目":"Services","投資諮詢":"Investment Advisory","商機媒合":"Business Matching","經貿考察":"Trade Missions","文化活動":"Cultural Events","資源":"Resources","市場報告":"Market Reports","法規資訊":"Regulations","簽證須知":"Visa Information","常見問題":"FAQ","聯絡資訊":"Contact Info","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","週一至週五 09:00–18:00":"Mon–Fri 09:00–18:00","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economic & Cultural Promotion Association. All rights reserved.","搜尋":"Search","選單":"Menu","輸入您的電子郵件，訂閱電子報":"Enter your email to subscribe"},"nl":{"__title":"Home | Suriname Economische en Culturele Promotievereniging","首頁｜蘇里南共和國經濟文化促進會":"Home | Suriname Economische en Culturele Promotievereniging","媒體中心":"Mediacentrum","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economische en Culturele Promotievereniging","首頁":"Home","關於本會":"Over ons","經貿合作":"Handel","文化交流":"Cultuur","認識蘇里南":"Suriname","最新消息":"Nieuws","會刊 2026":"Tijdschrift 2026","聯絡我們":"Contact","加入會員":"Lid worden","連結香港與蘇里南":"Hongkong en Suriname verbinden","共創經貿與文化":"— een nieuw hoofdstuk in","新篇章":"handel & cultuur","本會以「經貿互通、文化共融、友誼長存、共創繁榮」為核心理念，推動中國內地、香港與蘇里南的經貿投資合作，搭建官方溝通與民間交流的常態平台。":"Ons uitgangspunt is handelsverbinding, culturele verbondenheid, blijvende vriendschap en gedeelde welvaart. Wij bevorderen handel en investeringen tussen het Chinese vasteland, Hongkong en Suriname en bouwen een vast platform voor officieel overleg en contacten tussen burgers.","探索投資商機":"Ontdek kansen","認識本會":"Over ECPA","中蘇建交週年":"Jaar China–Suriname-betrekkingen","本會宗旨":"Onze missie","重點合作領域":"Belangrijkste samenwerkingsgebieden","森林覆蓋率 %":"Bosbedekking %","簽證與入境資訊":"Visum & inreis","商機媒合申請":"Aanvraag matchmaking","市場研究報告":"Marktonderzoeksrapporten","活動報名":"Inschrijven evenementen","創會元年":"Oprichtingsjaar","本會於中蘇建交五十週年成立，以務實對接推動項目落地。":"Opgericht in het 50e jaar van de China–Suriname-betrekkingen zetten wij samenwerking om in concrete projecten.","以信任為基礎，":"Gebouwd op vertrouwen:","打造兩國合作的長期平台":"een duurzaam platform voor samenwerking","蘇里南共和國經濟文化促進會為香港註冊非牟利社團，由企業家、專業人士與僑界代表共同發起，協助會員對接蘇里南政府部門與業界，推動項目落地。":"De Suriname Economische en Culturele Promotievereniging is een non-profitorganisatie naar Hongkongs recht. Ondernemers, professionals en vertegenwoordigers van de Chinese gemeenschap richtten haar op. Wij helpen leden bij contacten met Surinaamse overheidsdiensten en bedrijven en bij het uitvoeren van projecten.","經濟合作":"Economische samenwerking","推動雙邊貿易、投資與基建項目對接。":"Handels-, investerings- en infrastructuurprojecten aan elkaar koppelen.","介紹蘇里南歷史國情與多元文化。":"De geschiedenis, samenleving en diverse cultuur van Suriname presenteren.","搭建平台":"Een platform bouwen","官方溝通、民間交流與資源共享的常態機制。":"Een vast mechanisme voor officieel overleg, uitwisseling tussen burgers en gedeelde middelen.","了解本會宗旨與組織":"Onze missie & organisatie","重點合作產業":"Kernsectoren","蘇里南擁有豐富天然資源與戰略區位，為進入南美洲與加勒比海共同體（CARICOM）市場之門戶。":"Met zijn natuurlijke rijkdom en strategische ligging is Suriname een toegangspoort tot Zuid-Amerika en CARICOM.","查看完整投資指南":"Bekijk de investeringsgids","農業與食品加工":"Landbouw & voedselverwerking","稻米、香蕉與熱帶作物；農業技術、糧食安全與加工合作。":"Rijst, bananen en tropische gewassen; landbouwtechniek, voedselzekerheid en verwerking.","了解更多":"Meer informatie","能源與礦產":"Energie & mijnbouw","近海油氣開發、清潔能源、礦業與電力基建。":"Offshore olie en gas, schone energie, mijnbouw en energie-infrastructuur.","林業與永續發展":"Bosbouw & duurzaamheid","森林覆蓋率 93%；木材貿易、加工與碳權合作。":"93% bosbedekking; houthandel, verwerking en koolstofkredieten.","觀光與生態旅遊":"Toerisme & ecotoerisme","世界遺產歷史城區與雨林生態旅遊。":"Een historische binnenstad met werelderfgoed en ecotoerisme in het regenwoud.","物流與港口建設":"Logistiek & havens","港口、道路、橋樑與區域互聯互通基建。":"Havens, wegen, bruggen en regionale verbindingen.","數字與藍色經濟":"Digitale & blauwe economie","數字經濟、藍色經濟與智慧城市合作。":"Digitale economie, blauwe economie en smartcityprojecten.","位於南美洲東北岸，融合原住民、非裔、印度裔、爪哇裔、華裔與歐洲文化，是全球最具多元族群特色的國家之一。":"Aan de noordoostkust van Zuid-Amerika, met inheemse, Afrikaanse, Indiase, Javaanse, Chinese en Europese culturen — een van de meest diverse landen ter wereld.","國家概況":"Landenprofiel","首都":"Hoofdstad","帕拉馬利博":"Paramaribo","森林覆蓋率":"Bosbedekking","人口":"Bevolking","65.7 萬":"657.000","官方語言":"Officiële taal","荷蘭語":"Nederlands","通用 Sranan Tongo":"Sranantongo veel gesproken","國內生產總值":"BBP","45 億美元":"US$ 4,5 miljard","2025 年，IMF 資料":"2025, IMF-gegevens","貨幣":"Munteenheid","蘇里南元":"Surinaamse dollar","最新消息與活動":"Nieuws & evenementen","全部":"Alle","經貿":"Handel","文化":"Cultuur","公告":"Mededeling","本會出席澳門第 17 屆國際基建投資論壇，與蘇里南部長會面":"ECPA neemt deel aan het 17e internationale infrastructuurforum in Macau en ontmoet de Surinaamse minister","與中國外交部拉美司張潤司長及蘇里南公共工程與空間規劃部部長曾錦榮交流。":"Gesproken met de heer Zhang Run, directeur-generaal van het departement Latijns-Amerika en het Caribisch gebied van het Chinese ministerie van Buitenlandse Zaken, en met de heer Tsang Kam Wing, minister van Openbare Werken en Ruimtelijke Ordening van Suriname.","閱讀全文":"Lees meer","代表團赴蘇里南展開十日考察，四度獲部長接見":"Delegatie bezoekt Suriname tien dagen en wordt vier keer door de minister ontvangen","蘇里南部長與華為代表訪港，與國信證券會談融資":"Surinaamse minister en Huawei bezoeken Hongkong voor financieringsoverleg met Guosen Securities","近期活動":"Komende evenementen","活動行事曆":"Evenementenagenda","社區關懷":"Zorg voor de gemeenschap","中秋敬老派月餅（乙明邨）":"Midherfstmaancakes voor senioren (Yat Ming Estate)","陳克勤議員辦事處":"Kantoor van wetgevend raadslid Chan Hak-kan","RCEP 第四屆產業合作大會":"4e RCEP-conferentie voor industriële samenwerking","廣東雲浮":"Yunfu, Guangdong","紫荊社 35 週年紀念晚宴":"Diner bij 35 jaar Bauhinia Society","香港":"Hongkong","海南林業集團座談":"Rondetafelgesprek met Hainan Forestry Group","海南省海口市":"Haikou, Hainan","多元共融的文化之國":"Een land van vele culturen","從帕拉馬利博的木造殖民建築，到雨林深處的馬倫族工藝，蘇里南的文化地景豐富而獨特。本會透過展演、講座與交流計畫，讓兩地人民彼此認識、相互欣賞。":"Van de houten koloniale gebouwen van Paramaribo tot Marron-ambachten diep in het regenwoud: Surinames cultuur is rijk en uniek. Met optredens, lezingen en uitwisselingen brengen wij mensen uit beide landen samen.","藝術展演與節慶推廣":"Kunst & festivals","引介蘇里南當代藝術、織品與傳統音樂舞蹈來港。":"Surinaamse hedendaagse kunst, textiel, muziek en dans naar Hongkong brengen.","華僑社群連結":"Chinese gemeenschap","與蘇里南華人僑團互訪，深化僑界聯繫。":"Uitwisselingsbezoeken met Chinese gemeenschappen in Suriname om de banden te versterken.","教育與青年交流":"Onderwijs & jongerenuitwisseling","推動兩地大學與青年互訪交流。":"Uitwisseling van universiteiten en jongeren in beide richtingen.","探索文化交流計畫":"Ontdek culturele programma's","帕拉馬利博歷史城區":"Historische binnenstad van Paramaribo","2002 年列入世界遺產":"Werelderfgoed sinds 2002","交流與合作單位 · Partners & Contacts":"Partners & contacten","蘇里南公共工程與空間規劃部":"Ministerie van Openbare Werken en Ruimtelijke Ordening van Suriname","蘇里南財政與規劃部":"Ministerie van Financiën en Planning van Suriname","中國駐蘇里南大使館":"Chinese ambassade in Suriname","國信證券":"Guosen Securities","華為蘇里南":"Huawei Suriname","海南省林業集團":"Hainan Forestry Group","成為會員，搶先掌握南美洲商機":"Word lid en wees als eerste bij kansen in Zuid-Amerika","參與經貿考察團、項目對接、政策資訊與兩地交流活動。":"Neem deel aan handelsmissies, projectmatching, beleidsinformatie en uitwisselingsactiviteiten.","電子郵件":"E-mail","訂閱":"Abonneren","申請入會":"Lid worden","查看會員權益":"Bekijk ledenvoordelen","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Wij bevorderen handels-, investerings-, culturele en onderwijsuitwisseling tussen het Chinese vasteland, Hongkong en de Republiek Suriname en bouwen een vast platform voor officieel overleg en samenwerking met het bedrijfsleven.","宗旨與沿革":"Missie & geschiedenis","組織架構":"Organisatie","理監事名單":"Bestuursleden","年度報告":"Jaarverslagen","服務項目":"Diensten","投資諮詢":"Investeringsadvies","商機媒合":"Zakelijke matchmaking","經貿考察":"Handelsmissies","文化活動":"Culturele evenementen","資源":"Bronnen","市場報告":"Marktrapporten","法規資訊":"Regelgeving","簽證須知":"Visuminformatie","常見問題":"Veelgestelde vragen","聯絡資訊":"Contactgegevens","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","週一至週五 09:00–18:00":"ma–vr 09:00–18:00","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economische en Culturele Promotievereniging. Alle rechten voorbehouden.","搜尋":"Zoeken","選單":"Menu","輸入您的電子郵件，訂閱電子報":"Voer uw e-mailadres in om u te abonneren"}};
+    var HTML_LANG = { zh: 'zh-Hant', en: 'en', nl: 'nl' };
+    var textNodes = [], attrs = [], node;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = n.parentElement;
+      return (!p || p.closest('script, style, [data-i18n-skip]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    } });
+    while ((node = walker.nextNode())) textNodes.push({ node: node, orig: node.nodeValue });
+    document.querySelectorAll('[placeholder], [aria-label]').forEach(function (el) {
+      ['placeholder', 'aria-label'].forEach(function (a) { if (el.hasAttribute(a)) attrs.push({ el: el, attr: a, orig: el.getAttribute(a) }); });
+    });
+    var hides = document.querySelectorAll('[data-i18n-hide]');
+    var origTitle = document.title;
+    function tr(lang, src) { return lang === 'zh' ? src : ((DICT[lang] && DICT[lang][src]) || src); }
+    function apply(lang) {
+      if (!HTML_LANG[lang]) lang = 'zh';
+      textNodes.forEach(function (o) {
+        var key = o.orig.trim(), out = tr(lang, key);
+        o.node.nodeValue = out === key ? o.orig : o.orig.match(/^\s*/)[0] + out + o.orig.match(/\s*$/)[0];
+      });
+      attrs.forEach(function (o) { o.el.setAttribute(o.attr, tr(lang, o.orig)); });
+      hides.forEach(function (el) { el.style.display = lang === 'zh' ? '' : 'none'; });
+      document.title = lang === 'zh' ? origTitle : DICT[lang].__title;
+      document.documentElement.lang = HTML_LANG[lang];
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.className = 'lang-btn rounded border px-2 py-0.5 ' + (on ? 'border-line bg-white text-forest' : 'border-transparent hover:text-forest');
+      });
+      try { localStorage.setItem('ecpa-lang', lang); } catch (e) {}
+    }
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); }); });
+    var saved = 'zh';
+    try { saved = localStorage.getItem('ecpa-lang') || 'zh'; } catch (e) {}
+    if (saved !== 'zh') apply(saved);
+  })();
+</script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

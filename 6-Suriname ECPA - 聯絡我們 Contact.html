@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <script>
+        window.FontAwesomeConfig = {
+          autoReplaceSvg: 'nest'
+        };
+      </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聯絡我們｜蘇里南共和國經濟文化促進會</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        canvas: '#F6F8F7',
+        forest: { DEFAULT: '#1B5E3A', light: '#2A7A4F' },
+        emerald: { deep: '#103823' },
+        ink: '#17201B',
+        slate2: '#526058',
+        line: '#E3E8E5',
+        gold: { DEFAULT: '#D4AF37', tint: '#FDF8E7', dark: '#A8871F' },
+        crimson: { DEFAULT: '#B40A2D', hover: '#8F0824' },
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', '"Noto Serif TC"', 'serif'],
+        sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(16,56,35,0.04), 0 8px 24px -8px rgba(16,56,35,0.10)',
+        lift: '0 2px 4px rgba(16,56,35,0.05), 0 20px 40px -16px rgba(16,56,35,0.20)',
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-size: 16px; line-height: 1.65; overflow-wrap: break-word; }
+  @media (max-width: 639px) { body { hyphens: auto; } }
+  .eyebrow { letter-spacing: .18em; }
+  #main-nav .group.open > div { visibility: visible; opacity: 1; }
+  details[open] .faq-icon { transform: rotate(45deg); }
+  summary::-webkit-details-marker { display: none; }
+</style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+<div id="flag-stripe" class="flex h-[3px] w-full">
+  <div class="flex-[3] bg-forest"></div><div class="flex-1 bg-white"></div><div class="flex-[2] bg-crimson"></div><div class="flex-1 bg-white"></div><div class="flex-[3] bg-forest"></div>
+</div>
+
+<div id="utility-bar" class="hidden border-b border-line bg-canvas md:block">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between px-6 py-2 text-[13px] text-slate2 lg:px-8">
+    <div class="flex items-center gap-6">
+      <span class="flex items-center gap-2"><i class="fa-regular fa-envelope text-forest"></i>info@aiccdc1.org</span>
+      <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[11px] text-forest"></i>+852 2332 9282</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="hover:text-forest">媒體中心</a><span class="h-3 w-px bg-line"></span>
+      <div id="lang-switch" class="flex items-center gap-1 font-medium" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header id="header" class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-6 px-6 py-4 lg:px-8">
+    <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" id="logo" class="flex min-w-0 items-center gap-3">
+      <div class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-forest">
+        <div class="absolute inset-[5px] rounded-full border border-gold/60"></div>
+        <i class="fa-solid fa-star text-[15px] text-gold"></i>
+      </div>
+      <div class="flex min-h-[55px] min-w-0 flex-col justify-center leading-tight">
+        <div class="font-['Noto_Serif_TC'] text-[15px] font-semibold tracking-wide text-ink sm:text-[17px]">蘇里南共和國經濟文化促進會</div>
+        <div class="max-w-[200px] whitespace-normal text-[10px] font-medium uppercase tracking-[0.08em] text-slate2 sm:max-w-none sm:whitespace-nowrap">Suriname Economic &amp; Cultural Promotion Assn.</div>
+      </div>
+    </a>
+    <nav id="main-nav" class="hidden items-center gap-0.5 whitespace-nowrap text-[15px] font-medium text-ink xl:flex">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="flex items-center gap-1.5 whitespace-nowrap px-3 py-2 hover:text-forest">經貿合作 <i class="fa-solid fa-chevron-down text-[10px] text-slate2"></i></a>
+      <div class="group relative">
+        <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="flex items-center gap-1.5 whitespace-nowrap px-3 py-2 hover:text-forest">文化交流 <i class="fa-solid fa-chevron-down text-[10px] text-slate2"></i></a>
+        <div class="invisible absolute left-0 top-full z-50 w-[180px] rounded-lg border border-line bg-white p-1.5 opacity-0 shadow-soft transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">文化交流</a>
+          <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">認識蘇里南</a>
+        </div>
+      </div>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" aria-current="page" class="relative whitespace-nowrap px-3 py-2 text-forest after:absolute after:inset-x-3 after:-bottom-[17px] after:h-[2px] after:bg-gold">聯絡我們</a>
+    </nav>
+    <div class="flex shrink-0 items-center gap-3">
+      <button class="hidden h-10 w-10 items-center justify-center rounded-full border border-line text-slate2 hover:border-forest hover:text-forest md:flex" aria-label="搜尋"><i class="fa-solid fa-magnifying-glass text-sm"></i></button>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hidden whitespace-nowrap rounded-md bg-crimson px-5 py-2.5 text-[14px] font-semibold text-white transition hover:bg-crimson-hover sm:inline-flex">加入會員</a>
+      <button id="menu-btn" class="flex h-10 w-10 items-center justify-center rounded-md border border-line xl:hidden" aria-label="選單"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-line bg-white px-6 py-4 xl:hidden">
+    <div class="grid gap-1 text-[15px] font-medium">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="rounded px-3 py-2">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="rounded px-3 py-2">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="rounded px-3 py-2">經貿合作</a>
+      <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="rounded px-3 py-2">文化交流</a>
+      <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="rounded px-3 py-2 pl-6 text-[14px] text-slate2"><span class="mr-1.5 text-slate2/70">↳</span>認識蘇里南</a>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="rounded px-3 py-2">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="rounded px-3 py-2">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" aria-current="page" class="rounded bg-canvas px-3 py-2 text-forest">聯絡我們</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="mt-2 rounded-md bg-crimson px-3 py-2.5 text-center text-white">加入會員</a>
+      <div id="lang-switch-mobile" class="mt-3 flex items-center justify-center gap-2 text-[14px] font-medium text-slate2" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="page-hero" class="relative overflow-hidden bg-emerald-deep pb-28">
+  <div class="absolute -right-24 -top-32 h-[420px] w-[420px] rounded-full border border-gold/15"></div>
+  <div class="absolute -right-4 -top-12 h-[260px] w-[260px] rounded-full border border-gold/10"></div>
+  <div class="relative mx-auto w-full max-w-[1280px] px-6 pt-16 lg:px-8 lg:pt-20">
+    <nav id="breadcrumb" class="flex items-center gap-2 text-[13px] text-white/60" aria-label="breadcrumb">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="hover:text-white">首頁</a><i class="fa-solid fa-chevron-right text-[9px]"></i><span class="text-gold">聯絡我們</span>
+    </nav>
+    <div class="mt-8 max-w-[640px]">
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-10 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold">Contact Us</span></div>
+      <h1 class="font-['Noto_Serif_TC'] text-[40px] font-semibold leading-[1.25] text-white lg:text-[54px]">聯絡我們</h1>
+      <p class="mt-5 text-[17px] text-white/75">無論是投資諮詢、活動合作或媒體採訪，歡迎與我們聯繫，秘書處將於 2 個工作天內回覆。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Info cards -->
+<section id="contact-cards" class="relative -mt-16 px-6 lg:px-8">
+  <div class="mx-auto grid w-full max-w-[1280px] gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div class="rounded-xl border border-line bg-white p-6 shadow-soft"><div class="flex h-11 w-11 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-location-dot"></i></div><div class="mt-5 text-[13px] text-slate2">辦公室地址</div><div class="mt-1 font-semibold leading-snug">香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室</div></div>
+    <div class="rounded-xl border border-line bg-white p-6 shadow-soft"><div class="flex h-11 w-11 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-phone"></i></div><div class="mt-5 text-[13px] text-slate2">聯絡電話</div><div class="mt-1 font-semibold">+852 2332 9282</div><div class="text-[13px] text-slate2">傳真 +852 2332 9003</div></div>
+    <div class="rounded-xl border border-line bg-white p-6 shadow-soft"><div class="flex h-11 w-11 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-regular fa-envelope"></i></div><div class="mt-5 text-[13px] text-slate2">電子郵件</div><div class="mt-1 break-all font-semibold">info@aiccdc1.org</div></div>
+    <div class="rounded-xl border border-line bg-white p-6 shadow-soft"><div class="flex h-11 w-11 items-center justify-center rounded-lg bg-gold text-white"><i class="fa-regular fa-clock"></i></div><div class="mt-5 text-[13px] text-slate2">服務時間</div><div class="mt-1 font-semibold">週一至週五 09:00–18:00</div><div class="text-[13px] text-slate2">公眾假期休息</div></div>
+  </div>
+</section>
+
+<!-- Form + departments -->
+<section id="contact-main" class="bg-white py-24">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-12 px-6 lg:grid-cols-12 lg:px-8">
+    <div id="contact-form-panel" class="rounded-2xl border border-line p-8 lg:col-span-7 lg:p-10">
+    <form id="contact-form" novalidate>
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Send a Message</span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[30px] font-semibold">線上留言</h2>
+      <p class="mt-2 text-[14px] text-slate2">標示 <span class="font-semibold text-crimson">*</span> 為必填欄位</p>
+
+      <!-- Error summary (shown on submit if invalid) -->
+      <div id="error-summary" role="alert" tabindex="-1" class="mt-6 hidden rounded-lg border border-crimson/30 bg-crimson/5 p-4 focus:outline-none">
+        <div class="flex gap-3">
+          <i class="fa-solid fa-circle-exclamation mt-0.5 text-crimson"></i>
+          <div>
+            <p class="text-[14px] font-semibold text-crimson">尚有 <span id="error-count" data-i18n-skip>0</span> 個欄位需要修正，請檢查後再送出。</p>
+            <ul id="error-list" data-i18n-skip class="mt-1.5 space-y-0.5 text-[13px] text-crimson/90"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <span class="text-[14px] font-semibold">洽詢類別</span>
+        <div id="category-chips" class="mt-3 flex flex-wrap gap-2 text-[14px]" role="radiogroup" aria-label="洽詢類別">
+          <button type="button" role="radio" aria-checked="true" class="chip rounded-full border border-forest bg-forest px-4 py-2 font-medium text-white">投資諮詢</button>
+          <button type="button" role="radio" aria-checked="false" class="chip rounded-full border border-line px-4 py-2 hover:border-forest hover:text-forest">入會申請</button>
+          <button type="button" role="radio" aria-checked="false" class="chip rounded-full border border-line px-4 py-2 hover:border-forest hover:text-forest">活動合作</button>
+          <button type="button" role="radio" aria-checked="false" class="chip rounded-full border border-line px-4 py-2 hover:border-forest hover:text-forest">媒體採訪</button>
+          <button type="button" role="radio" aria-checked="false" class="chip rounded-full border border-line px-4 py-2 hover:border-forest hover:text-forest">其他</button>
+        </div>
+      </div>
+
+      <div class="mt-6 grid gap-6 sm:grid-cols-2">
+        <div class="field" data-field="name">
+          <label for="f-name" class="text-[14px] font-semibold">姓名 <span class="text-crimson">*</span></label>
+          <div class="relative mt-2">
+            <input id="f-name" name="name" type="text" required placeholder="請輸入姓名" aria-describedby="e-name" class="h-12 w-full rounded-md border border-line px-4 pr-10 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10">
+            <i class="state-icon pointer-events-none absolute right-4 top-1/2 hidden -translate-y-1/2 text-[14px]"></i>
+          </div>
+          <p id="e-name" class="err mt-1.5 hidden items-center gap-1.5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+        </div>
+        <div class="field">
+          <label for="f-org" class="text-[14px] font-semibold">公司／單位</label>
+          <input id="f-org" name="org" type="text" placeholder="選填" class="mt-2 h-12 w-full rounded-md border border-line px-4 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10">
+        </div>
+        <div class="field" data-field="email">
+          <label for="f-email" class="text-[14px] font-semibold">電子郵件 <span class="text-crimson">*</span></label>
+          <div class="relative mt-2">
+            <input id="f-email" name="email" type="email" required placeholder="name@example.com" aria-describedby="e-email" class="h-12 w-full rounded-md border border-line px-4 pr-10 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10">
+            <i class="state-icon pointer-events-none absolute right-4 top-1/2 hidden -translate-y-1/2 text-[14px]"></i>
+          </div>
+          <p id="e-email" class="err mt-1.5 hidden items-center gap-1.5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+        </div>
+        <div class="field" data-field="phone">
+          <label for="f-phone" class="text-[14px] font-semibold">聯絡電話</label>
+          <div class="relative mt-2">
+            <input id="f-phone" name="phone" type="tel" placeholder="09xx-xxx-xxx" aria-describedby="e-phone" class="h-12 w-full rounded-md border border-line px-4 pr-10 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10">
+            <i class="state-icon pointer-events-none absolute right-4 top-1/2 hidden -translate-y-1/2 text-[14px]"></i>
+          </div>
+          <p id="e-phone" class="err mt-1.5 hidden items-center gap-1.5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+        </div>
+        <div class="field sm:col-span-2" data-field="subject">
+          <label for="f-subject" class="text-[14px] font-semibold">主旨 <span class="text-crimson">*</span></label>
+          <div class="relative mt-2">
+            <input id="f-subject" name="subject" type="text" required maxlength="60" placeholder="請簡述洽詢主旨" aria-describedby="e-subject" class="h-12 w-full rounded-md border border-line px-4 pr-10 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10">
+            <i class="state-icon pointer-events-none absolute right-4 top-1/2 hidden -translate-y-1/2 text-[14px]"></i>
+          </div>
+          <p id="e-subject" class="err mt-1.5 hidden items-center gap-1.5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+        </div>
+        <div class="field sm:col-span-2" data-field="message">
+          <label for="f-message" class="text-[14px] font-semibold">留言內容 <span class="text-crimson">*</span></label>
+          <textarea id="f-message" name="message" rows="5" required maxlength="1000" placeholder="請輸入您的問題或需求（至少 10 個字）" aria-describedby="e-message" class="mt-2 block w-full rounded-md border border-line px-4 py-3 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></textarea>
+          <div class="mt-1.5 flex items-start justify-between gap-4">
+            <p id="e-message" class="err hidden items-center gap-1.5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+            <span id="msg-count" data-i18n-skip class="ml-auto shrink-0 text-[12px] text-slate2">0 / 1000</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col items-start justify-between gap-5 border-t border-line pt-6 sm:flex-row sm:items-start">
+        <div class="field" data-field="consent">
+          <label for="f-consent" class="flex cursor-pointer items-start gap-2 text-[13px] text-slate2"><input id="f-consent" name="consent" type="checkbox" required aria-describedby="e-consent" class="mt-1 shrink-0 accent-[#1B5E3A]"><span>我同意本會依隱私權政策處理我的個人資料。<span class="ml-0.5 text-crimson">*</span></span></label>
+          <p id="e-consent" class="err mt-1.5 hidden items-center gap-1.5 pl-5 text-[13px] text-crimson"><i class="fa-solid fa-circle-exclamation text-[12px]"></i><span></span></p>
+        </div>
+        <button id="submit-btn" type="submit" class="inline-flex shrink-0 items-center gap-2 rounded-md bg-crimson px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-crimson-hover disabled:cursor-not-allowed disabled:opacity-70">
+          <span id="submit-label" data-i18n-skip>送出留言</span> <i id="submit-icon" class="fa-solid fa-paper-plane text-[13px]"></i>
+        </button>
+      </div>
+    </form>
+
+    <!-- Success confirmation -->
+    <div id="form-success" class="hidden py-6 text-center" role="status" aria-live="polite" tabindex="-1">
+      <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-forest/10 ring-8 ring-forest/5">
+        <i class="fa-solid fa-check text-[26px] text-forest"></i>
+      </div>
+      <span class="eyebrow mt-6 block text-[12px] font-semibold uppercase text-gold-dark">Message Sent</span>
+      <h2 class="mt-2 font-['Noto_Serif_TC'] text-[28px] font-semibold">感謝您的留言！</h2>
+      <p class="mx-auto mt-3 max-w-[440px] text-[15px] text-slate2">我們已收到您的訊息，秘書處將於 <span class="font-semibold text-ink">2 個工作天內</span> 回覆至 <span id="success-email" data-i18n-skip class="font-semibold text-forest"></span>。</p>
+      <dl class="mx-auto mt-8 grid max-w-[440px] grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line text-left">
+        <div class="bg-canvas p-4"><dt class="text-[12px] text-slate2">案件編號</dt><dd id="success-ref" data-i18n-skip class="mt-0.5 font-semibold tracking-wide"></dd></div>
+        <div class="bg-canvas p-4"><dt class="text-[12px] text-slate2">洽詢類別</dt><dd id="success-cat" data-i18n-skip class="mt-0.5 font-semibold"></dd></div>
+      </dl>
+      <p class="mt-5 text-[13px] text-slate2">確認信已寄出，若未收到請檢查垃圾郵件匣。</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <button id="new-message" type="button" class="inline-flex items-center gap-2 rounded-md border border-forest px-6 py-3 text-[14px] font-semibold text-forest hover:bg-forest hover:text-white"><i class="fa-solid fa-pen text-[12px]"></i> 再寫一則留言</button>
+        <a href="#faq" class="inline-flex items-center gap-2 rounded-md px-6 py-3 text-[14px] font-semibold text-slate2 hover:text-forest">查看常見問題 <i class="fa-solid fa-arrow-right text-[12px]"></i></a>
+      </div>
+    </div>
+    </div>
+
+    <div class="space-y-6 lg:col-span-5">
+      <div id="departments" class="rounded-2xl border border-line bg-canvas p-8">
+        <h3 class="text-[18px] font-semibold">各組聯絡窗口</h3>
+        <ul class="mt-6 space-y-5">
+          <li class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-forest"><i class="fa-solid fa-chart-line"></i></div><div><div class="font-semibold">經貿發展組</div><div class="text-[14px] text-slate2">info@aiccdc1.org</div></div></li>
+          <li class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-forest"><i class="fa-solid fa-masks-theater"></i></div><div><div class="font-semibold">文化交流組</div><div class="text-[14px] text-slate2">info@aiccdc1.org</div></div></li>
+          <li class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-forest"><i class="fa-solid fa-id-card"></i></div><div><div class="font-semibold">會員服務組</div><div class="text-[14px] text-slate2">info@aiccdc1.org</div></div></li>
+          <li class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-forest"><i class="fa-solid fa-newspaper"></i></div><div><div class="font-semibold">媒體公關</div><div class="text-[14px] text-slate2">info@aiccdc1.org</div></div></li>
+        </ul>
+      </div>
+      <div id="paramaribo-office" class="relative overflow-hidden rounded-2xl bg-emerald-deep p-8 text-white">
+        <div class="absolute -right-8 -top-8 h-36 w-36 rounded-full border border-gold/20"></div>
+        <span class="eyebrow text-[11px] font-semibold uppercase text-gold">Liaison Office</span>
+        <h3 class="mt-3 text-[20px] font-semibold">上海聯絡處</h3>
+        <ul class="mt-5 space-y-3 text-[14px] text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-gold/80"></i>中國上海市（多明尼加及蘇里南聯絡處，籌備中）</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-gold/80"></i>詳情請聯絡香港秘書處</li>
+          <li class="flex gap-3"><i class="fa-regular fa-clock mt-1 text-gold/80"></i>週一至週五 09:00–18:00（UTC+8）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section id="map" class="bg-white pb-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="relative grid overflow-hidden rounded-2xl border border-line lg:grid-cols-12">
+      <div id="map-canvas" class="relative min-h-[360px] overflow-hidden bg-[#E9EFEB] lg:col-span-8">
+        <div class="absolute inset-y-0 left-[18%] w-6 bg-white/80"></div>
+        <div class="absolute inset-y-0 left-[62%] w-4 bg-white/70"></div>
+        <div class="absolute inset-x-0 top-[38%] h-7 bg-white/90"></div>
+        <div class="absolute inset-x-0 top-[74%] h-4 bg-white/70"></div>
+        <div class="absolute left-[24%] top-[8%] h-[24%] w-[34%] rounded-lg bg-forest/10"></div>
+        <div class="absolute left-[66%] top-[46%] h-[22%] w-[26%] rounded-lg bg-forest/15"></div>
+        <div class="absolute left-[4%] top-[48%] h-[20%] w-[12%] rounded-lg bg-white/60"></div>
+        <div class="absolute left-[24%] top-[48%] h-[20%] w-[34%] rounded-lg bg-white/60"></div>
+        <div class="absolute left-[40%] top-[26%] flex -translate-x-1/2 flex-col items-center">
+          <div class="rounded-lg bg-white px-4 py-2.5 text-center shadow-lift"><div class="text-[13px] font-semibold">蘇里南共和國經濟文化促進會</div><div class="text-[12px] text-slate2">香港旺角通菜街 1A-1L 號<br>威達商業大廈 20 字樓 08 室</div></div>
+          <div class="mt-1 flex h-11 w-11 items-center justify-center rounded-full bg-crimson text-white ring-8 ring-crimson/20"><i class="fa-solid fa-location-dot"></i></div>
+        </div>
+        <div class="absolute left-[64%] top-[34%] flex items-center gap-2 rounded-full bg-white px-3 py-1 text-[12px] font-medium shadow-soft"><span class="flex h-5 w-5 items-center justify-center rounded-full bg-crimson text-[10px] text-white">M</span>港鐵旺角站</div>
+        <div class="absolute bottom-4 right-4 flex flex-col overflow-hidden rounded-md border border-line bg-white text-slate2 shadow-soft"><button class="flex h-9 w-9 items-center justify-center hover:text-forest"><i class="fa-solid fa-plus text-[12px]"></i></button><button class="flex h-9 w-9 items-center justify-center border-t border-line hover:text-forest"><i class="fa-solid fa-minus text-[12px]"></i></button></div>
+      </div>
+      <div class="flex flex-col p-8 lg:col-span-4">
+        <h3 class="text-[18px] font-semibold">交通方式</h3>
+        <ul class="mb-8 mt-6 space-y-5 text-[14px]">
+          <li class="flex gap-4"><div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-crimson/10 text-crimson"><i class="fa-solid fa-train-subway"></i></div><div><div class="font-semibold">港鐵</div><p class="text-slate2">港鐵旺角站 E2 出口，沿通菜街步行約 5 分鐘。</p></div></li>
+          <li class="flex gap-4"><div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-bus"></i></div><div><div class="font-semibold">公車</div><p class="text-slate2">多條巴士路線途經旺角，於「旺角站」下車。</p></div></li>
+          <li class="flex gap-4"><div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold-tint text-gold-dark"><i class="fa-solid fa-square-parking"></i></div><div><div class="font-semibold">停車</div><p class="text-slate2">大樓地下室設有收費停車場。</p></div></li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%B8%AF%E6%97%BA%E8%A7%92%E9%80%9A%E8%8F%9C%E8%A1%971A-1L%E8%99%9F%E5%A8%81%E9%81%94%E5%95%86%E6%A5%AD%E5%A4%A7%E5%BB%88" class="mt-auto inline-flex items-center justify-center gap-2 rounded-md border border-forest px-5 py-3 pt-3 text-[14px] font-semibold text-forest hover:bg-forest hover:text-white"><i class="fa-solid fa-diamond-turn-right"></i> 在 Google 地圖開啟</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-canvas py-24">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-12 px-6 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-4">
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">FAQ</span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">常見問題</h2>
+      <p class="mt-5 text-[16px] text-slate2">找不到您的問題？歡迎直接來電或留言。</p>
+    </div>
+    <div id="faq-list" class="space-y-3 lg:col-span-8">
+      <details class="group rounded-xl border border-line bg-white" open>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-semibold">如何申請成為會員？會費多少？<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-canvas text-forest transition"><i class="fa-solid fa-plus text-[12px]"></i></span></summary>
+        <p class="px-6 pb-6 text-[15px] leading-relaxed text-slate2">可於線上填寫入會申請表，經理事會審核通過後繳納會費。會費詳情請向秘書處查詢。</p>
+      </details>
+      <details class="group rounded-xl border border-line bg-white">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-semibold">非會員可以使用商機媒合服務嗎？<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-canvas text-forest transition"><i class="fa-solid fa-plus text-[12px]"></i></span></summary>
+        <p class="px-6 pb-6 text-[15px] leading-relaxed text-slate2">非會員可提出申請，惟須支付服務費；會員享有免費初步諮詢及優惠價格。</p>
+      </details>
+      <details class="group rounded-xl border border-line bg-white">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-semibold">本會可以協助辦理蘇里南簽證嗎？<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-canvas text-forest transition"><i class="fa-solid fa-plus text-[12px]"></i></span></summary>
+        <p class="px-6 pb-6 text-[15px] leading-relaxed text-slate2">本會提供簽證流程諮詢；《中蘇互免簽證協定》已於 2021 年 5 月 1 日生效，其他護照請依蘇里南官方規定辦理。</p>
+      </details>
+      <details class="group rounded-xl border border-line bg-white">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-semibold">如何與本會合作舉辦文化活動？<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-canvas text-forest transition"><i class="fa-solid fa-plus text-[12px]"></i></span></summary>
+        <p class="px-6 pb-6 text-[15px] leading-relaxed text-slate2">歡迎來信文化交流組，提供活動企劃書，我們將於兩週內回覆合作可行性。</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="footer" class="bg-emerald-deep text-white/70">
+  <div class="mx-auto w-full max-w-[1280px] px-6 pb-10 pt-20 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-3">
+          <div class="relative flex h-11 w-11 items-center justify-center rounded-full bg-white/10"><div class="absolute inset-[5px] rounded-full border border-gold/50"></div><i class="fa-solid fa-star text-[15px] text-gold"></i></div>
+          <div class="leading-tight"><div class="font-['Noto_Serif_TC'] text-[16px] font-semibold text-white">蘇里南共和國經濟文化促進會</div><div class="text-[10px] uppercase tracking-[0.14em] text-white/50">Suriname ECPA</div></div>
+        </div>
+        <p class="mt-6 max-w-[340px] text-[14px] leading-relaxed">促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。</p>
+      </div>
+      <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-5">
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">關於本會</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">宗旨與沿革</a></li><li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">組織架構</a></li><li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">理監事名單</a></li><li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">年度報告</a></li></ul></div>
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">服務項目</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">投資諮詢</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">商機媒合</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">經貿考察</a></li><li><a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="hover:text-white">文化活動</a></li></ul></div>
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">資源</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">市場報告</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">法規資訊</a></li><li><a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="hover:text-white">簽證須知</a></li><li><a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hover:text-white">常見問題</a></li></ul></div>
+      </div>
+      <div class="lg:col-span-3">
+        <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">聯絡資訊</h4>
+        <ul class="mt-5 space-y-4 text-[14px]">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-gold/80"></i>香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-gold/80"></i>+852 2332 9282</li>
+          <li class="flex gap-3"><i class="fa-regular fa-envelope mt-1 text-gold/80"></i>info@aiccdc1.org</li>
+          <li class="flex gap-3"><i class="fa-regular fa-clock mt-1 text-gold/80"></i>週一至週五 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-[13px] text-white/50 md:flex-row md:items-center">
+      <p>© 2026 蘇里南共和國經濟文化促進會 Suriname Economic &amp; Cultural Promotion Association. All rights reserved.</p>
+    </div>
+  </div>
+  <div class="flex h-[3px] w-full"><div class="flex-[3] bg-forest"></div><div class="flex-1 bg-white/80"></div><div class="flex-[2] bg-crimson"></div><div class="flex-1 bg-white/80"></div><div class="flex-[3] bg-forest"></div></div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click', function () {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+
+  // ---------- i18n: 繁中 / EN / NL ----------
+  (function () {
+    var DICT = {"en":{"__title":"Contact | Suriname Economic & Cultural Promotion Association","聯絡我們｜蘇里南共和國經濟文化促進會":"Contact | Suriname Economic & Cultural Promotion Association","媒體中心":"Media Center","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economic & Cultural Promotion Association","首頁":"Home","關於本會":"About Us","經貿合作":"Trade","文化交流":"Culture","認識蘇里南":"Suriname","最新消息":"News","會刊 2026":"Journal 2026","聯絡我們":"Contact","加入會員":"Join Us","無論是投資諮詢、活動合作或媒體採訪，歡迎與我們聯繫，秘書處將於 2 個工作天內回覆。":"Whether it's an investment inquiry, an event partnership or a media request, get in touch — our secretariat replies within 2 working days.","辦公室地址":"Office Address","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","聯絡電話":"Phone","傳真 +852 2332 9003":"Fax +852 2332 9003","電子郵件":"Email","服務時間":"Office Hours","週一至週五 09:00–18:00":"Mon–Fri 09:00–18:00","公眾假期休息":"Closed on public holidays","線上留言":"Send Us a Message","標示":"Fields marked","為必填欄位":"are required","尚有":"There are","個欄位需要修正，請檢查後再送出。":"field(s) that need attention. Please review and submit again.","洽詢類別":"Enquiry type","投資諮詢":"Investment Advisory","入會申請":"Membership","活動合作":"Event Partnership","媒體採訪":"Media Inquiry","其他":"Other","姓名":"Full Name","公司／單位":"Company / Organization","主旨":"Subject","留言內容":"Message","我同意本會依隱私權政策處理我的個人資料。":"I agree to the processing of my personal data under the Privacy Policy.","送出留言":"Send message","感謝您的留言！":"Thank you for your message!","我們已收到您的訊息，秘書處將於":"We've received your message. Our secretariat will reply within","2 個工作天內":"2 working days","回覆至":"at","案件編號":"Reference No.","確認信已寄出，若未收到請檢查垃圾郵件匣。":"A confirmation email is on its way — please check your spam folder if it doesn't arrive.","再寫一則留言":"Write another message","查看常見問題":"View FAQ","各組聯絡窗口":"Department Contacts","經貿發展組":"Trade Development","文化交流組":"Cultural Exchange","會員服務組":"Member Services","媒體公關":"Press & Media","上海聯絡處":"Shanghai Liaison Office","中國上海市（多明尼加及蘇里南聯絡處，籌備中）":"Shanghai, China (liaison office for the Dominican Republic and Suriname, in preparation)","詳情請聯絡香港秘書處":"For details, contact the Hong Kong Secretariat","週一至週五 09:00–18:00（UTC+8）":"Mon–Fri 09:00–18:00 (UTC+8)","香港旺角通菜街 1A-1L 號":"1A-1L Tung Choi Street, Mong Kok, Hong Kong","威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building","港鐵旺角站":"MTR Mong Kok Station","交通方式":"Getting Here","港鐵":"MTR","港鐵旺角站 E2 出口，沿通菜街步行約 5 分鐘。":"Leave Mong Kok Station by Exit E2 and walk about 5 minutes along Tung Choi Street.","公車":"Bus","多條巴士路線途經旺角，於「旺角站」下車。":"Several bus routes pass through Mong Kok; get off at Mong Kok Station.","停車":"Parking","大樓地下室設有收費停車場。":"Paid parking is available in the building's basement.","在 Google 地圖開啟":"Open in Google Maps","常見問題":"FAQ","找不到您的問題？歡迎直接來電或留言。":"Can't find your question? Give us a call or send a message.","如何申請成為會員？會費多少？":"How do I become a member, and what are the fees?","可於線上填寫入會申請表，經理事會審核通過後繳納會費。會費詳情請向秘書處查詢。":"Apply online. Once the Board approves your application, you pay the membership fee. Ask the Secretariat for the current fees.","非會員可以使用商機媒合服務嗎？":"Can non-members use the business matching service?","非會員可提出申請，惟須支付服務費；會員享有免費初步諮詢及優惠價格。":"Yes — non-members can apply for a service fee. Members receive a free initial consultation and discounted rates.","本會可以協助辦理蘇里南簽證嗎？":"Can you help me get a Suriname visa?","本會提供簽證流程諮詢；《中蘇互免簽證協定》已於 2021 年 5 月 1 日生效，其他護照請依蘇里南官方規定辦理。":"We advise on the visa process. The China–Suriname mutual visa exemption agreement took effect on 1 May 2021. For other passports, follow Surinamese official rules.","如何與本會合作舉辦文化活動？":"How can we co-host a cultural event with you?","歡迎來信文化交流組，提供活動企劃書，我們將於兩週內回覆合作可行性。":"Email your event proposal to our Cultural Exchange team and we'll get back to you on feasibility within two weeks.","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Promoting trade, investment, cultural and educational exchange between Mainland China, Hong Kong and the Republic of Suriname, and building a regular platform for official dialogue and private-sector cooperation.","宗旨與沿革":"Mission & History","組織架構":"Organization","理監事名單":"Board Members","年度報告":"Annual Reports","服務項目":"Services","商機媒合":"Business Matching","經貿考察":"Trade Missions","文化活動":"Cultural Events","資源":"Resources","市場報告":"Market Reports","法規資訊":"Regulations","簽證須知":"Visa Information","聯絡資訊":"Contact Info","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economic & Cultural Promotion Association. All rights reserved.","搜尋":"Search","選單":"Menu","請輸入姓名":"Enter your name","選填":"Optional","請簡述洽詢主旨":"Briefly state the subject","請輸入您的問題或需求（至少 10 個字）":"Describe your question or request (at least 10 characters)"},"nl":{"__title":"Contact | Suriname Economische en Culturele Promotievereniging","聯絡我們｜蘇里南共和國經濟文化促進會":"Contact | Suriname Economische en Culturele Promotievereniging","媒體中心":"Mediacentrum","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economische en Culturele Promotievereniging","首頁":"Home","關於本會":"Over ons","經貿合作":"Handel","文化交流":"Cultuur","認識蘇里南":"Suriname","最新消息":"Nieuws","會刊 2026":"Tijdschrift 2026","聯絡我們":"Contact","加入會員":"Lid worden","無論是投資諮詢、活動合作或媒體採訪，歡迎與我們聯繫，秘書處將於 2 個工作天內回覆。":"Of het nu gaat om investeringsadvies, een evenementsamenwerking of een persverzoek: neem contact met ons op. Het secretariaat reageert binnen 2 werkdagen.","辦公室地址":"Kantooradres","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","聯絡電話":"Telefoon","傳真 +852 2332 9003":"Fax +852 2332 9003","電子郵件":"E-mail","服務時間":"Openingstijden","週一至週五 09:00–18:00":"ma–vr 09:00–18:00","公眾假期休息":"Gesloten op feestdagen","線上留言":"Stuur ons een bericht","標示":"Velden met","為必填欄位":"zijn verplicht","尚有":"Er zijn nog","個欄位需要修正，請檢查後再送出。":"veld(en) die aandacht nodig hebben. Controleer en verzend opnieuw.","洽詢類別":"Soort vraag","投資諮詢":"Investeringsadvies","入會申請":"Lidmaatschap","活動合作":"Evenementen","媒體採訪":"Pers","其他":"Overig","姓名":"Naam","公司／單位":"Bedrijf / organisatie","主旨":"Onderwerp","留言內容":"Bericht","我同意本會依隱私權政策處理我的個人資料。":"Ik ga akkoord met de verwerking van mijn persoonsgegevens volgens het privacybeleid.","送出留言":"Bericht versturen","感謝您的留言！":"Bedankt voor uw bericht!","我們已收到您的訊息，秘書處將於":"We hebben uw bericht ontvangen. Het secretariaat antwoordt binnen","2 個工作天內":"2 werkdagen","回覆至":"via","案件編號":"Referentienr.","確認信已寄出，若未收到請檢查垃圾郵件匣。":"Er is een bevestigingsmail verzonden. Controleer uw spammap als u niets ontvangt.","再寫一則留言":"Nog een bericht schrijven","查看常見問題":"Bekijk de FAQ","各組聯絡窗口":"Contact per afdeling","經貿發展組":"Handelsontwikkeling","文化交流組":"Culturele uitwisseling","會員服務組":"Ledenservice","媒體公關":"Pers & media","上海聯絡處":"Verbindingskantoor Shanghai","中國上海市（多明尼加及蘇里南聯絡處，籌備中）":"Shanghai, China (verbindingskantoor voor de Dominicaanse Republiek en Suriname, in voorbereiding)","詳情請聯絡香港秘書處":"Neem voor details contact op met het secretariaat in Hongkong","週一至週五 09:00–18:00（UTC+8）":"ma–vr 09:00–18:00 (UTC+8)","香港旺角通菜街 1A-1L 號":"Tung Choi Street 1A-1L, Mong Kok, Hongkong","威達商業大廈 20 字樓 08 室":"Kamer 08, 20e verdieping, Vittoria Commercial Building","港鐵旺角站":"MTR-station Mong Kok","交通方式":"Bereikbaarheid","港鐵":"MTR","港鐵旺角站 E2 出口，沿通菜街步行約 5 分鐘。":"Verlaat station Mong Kok via uitgang E2 en loop ongeveer 5 minuten langs Tung Choi Street.","公車":"Bus","多條巴士路線途經旺角，於「旺角站」下車。":"Verschillende buslijnen gaan door Mong Kok; stap uit bij Mong Kok Station.","停車":"Parkeren","大樓地下室設有收費停車場。":"Betaald parkeren in de kelder van het gebouw.","在 Google 地圖開啟":"Openen in Google Maps","常見問題":"Veelgestelde vragen","找不到您的問題？歡迎直接來電或留言。":"Staat uw vraag er niet bij? Bel ons of stuur een bericht.","如何申請成為會員？會費多少？":"Hoe word ik lid en wat kost het?","可於線上填寫入會申請表，經理事會審核通過後繳納會費。會費詳情請向秘書處查詢。":"Vraag online een lidmaatschap aan. Na goedkeuring door het bestuur betaalt u de contributie. Vraag het secretariaat naar de actuele tarieven.","非會員可以使用商機媒合服務嗎？":"Kunnen niet-leden gebruikmaken van zakelijke matchmaking?","非會員可提出申請，惟須支付服務費；會員享有免費初步諮詢及優惠價格。":"Ja, niet-leden kunnen een aanvraag indienen tegen een vergoeding. Leden krijgen een gratis eerste consult en korting.","本會可以協助辦理蘇里南簽證嗎？":"Kunt u helpen met een visum voor Suriname?","本會提供簽證流程諮詢；《中蘇互免簽證協定》已於 2021 年 5 月 1 日生效，其他護照請依蘇里南官方規定辦理。":"Wij adviseren over de visumprocedure. De Chinese-Surinaamse visumvrijstellingsovereenkomst geldt sinds 1 mei 2021. Voor andere paspoorten gelden de Surinaamse regels.","如何與本會合作舉辦文化活動？":"Hoe kunnen we samen een cultureel evenement organiseren?","歡迎來信文化交流組，提供活動企劃書，我們將於兩週內回覆合作可行性。":"Stuur uw evenementvoorstel naar ons team Culturele uitwisseling; binnen twee weken laten we weten of samenwerking mogelijk is.","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Wij bevorderen handels-, investerings-, culturele en onderwijsuitwisseling tussen het Chinese vasteland, Hongkong en de Republiek Suriname en bouwen een vast platform voor officieel overleg en samenwerking met het bedrijfsleven.","宗旨與沿革":"Missie & geschiedenis","組織架構":"Organisatie","理監事名單":"Bestuursleden","年度報告":"Jaarverslagen","服務項目":"Diensten","商機媒合":"Zakelijke matchmaking","經貿考察":"Handelsmissies","文化活動":"Culturele evenementen","資源":"Bronnen","市場報告":"Marktrapporten","法規資訊":"Regelgeving","簽證須知":"Visuminformatie","聯絡資訊":"Contactgegevens","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economische en Culturele Promotievereniging. Alle rechten voorbehouden.","搜尋":"Zoeken","選單":"Menu","請輸入姓名":"Voer uw naam in","選填":"Optioneel","請簡述洽詢主旨":"Geef kort het onderwerp","請輸入您的問題或需求（至少 10 個字）":"Beschrijf uw vraag of verzoek (minimaal 10 tekens)"}};
+    var UI = {
+      zh: {
+        send: '送出留言', sending: '傳送中…',
+        'label.name': '姓名', 'label.email': '電子郵件', 'label.phone': '聯絡電話', 'label.subject': '主旨', 'label.message': '留言內容', 'label.consent': '隱私權同意',
+        'name.req': '請輸入您的姓名', 'name.min': '姓名至少需 2 個字',
+        'email.req': '請輸入電子郵件', 'email.fmt': '電子郵件格式不正確，例如 name@example.com',
+        'phone.fmt': '電話格式不正確，請輸入 8–20 碼數字',
+        'subject.req': '請輸入洽詢主旨', 'subject.min': '主旨至少需 4 個字',
+        'message.req': '請輸入留言內容', 'message.min': function (n) { return '留言內容至少需 10 個字（目前 ' + n + ' 字）'; },
+        'consent.req': '請勾選同意隱私權政策後再送出'
+      },
+      en: {
+        send: 'Send Message', sending: 'Sending…',
+        'label.name': 'Full name', 'label.email': 'Email', 'label.phone': 'Phone', 'label.subject': 'Subject', 'label.message': 'Message', 'label.consent': 'Privacy consent',
+        'name.req': 'Please enter your name', 'name.min': 'Name must be at least 2 characters',
+        'email.req': 'Please enter your email address', 'email.fmt': 'Enter a valid email address, e.g. name@example.com',
+        'phone.fmt': 'Enter a valid phone number (8–20 digits)',
+        'subject.req': 'Please enter a subject', 'subject.min': 'Subject must be at least 4 characters',
+        'message.req': 'Please enter your message', 'message.min': function (n) { return 'Message must be at least 10 characters (currently ' + n + ')'; },
+        'consent.req': 'Please accept the Privacy Policy to continue'
+      },
+      nl: {
+        send: 'Bericht verzenden', sending: 'Verzenden…',
+        'label.name': 'Naam', 'label.email': 'E-mail', 'label.phone': 'Telefoon', 'label.subject': 'Onderwerp', 'label.message': 'Bericht', 'label.consent': 'Privacytoestemming',
+        'name.req': 'Vul uw naam in', 'name.min': 'Naam moet minimaal 2 tekens bevatten',
+        'email.req': 'Vul uw e-mailadres in', 'email.fmt': 'Voer een geldig e-mailadres in, bijv. naam@voorbeeld.nl',
+        'phone.fmt': 'Voer een geldig telefoonnummer in (8–20 cijfers)',
+        'subject.req': 'Vul een onderwerp in', 'subject.min': 'Onderwerp moet minimaal 4 tekens bevatten',
+        'message.req': 'Vul uw bericht in', 'message.min': function (n) { return 'Bericht moet minimaal 10 tekens bevatten (nu ' + n + ')'; },
+        'consent.req': 'Ga akkoord met het privacybeleid om verder te gaan'
+      }
+    };
+    var HTML_LANG = { zh: 'zh-Hant', en: 'en', nl: 'nl' };
+    var current = 'zh';
+
+    // Snapshot every translatable text node and attribute once, in its original (zh) form
+    var textNodes = [];
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        var p = n.parentElement;
+        if (!p || p.closest('script, style, [data-i18n-skip]')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while ((node = walker.nextNode())) textNodes.push({ node: node, orig: node.nodeValue });
+
+    var attrs = [];
+    document.querySelectorAll('[placeholder], [aria-label]').forEach(function (el) {
+      ['placeholder', 'aria-label'].forEach(function (a) {
+        if (el.hasAttribute(a)) attrs.push({ el: el, attr: a, orig: el.getAttribute(a) });
+      });
+    });
+    var origTitle = document.title;
+
+    function tr(zh) {
+      if (current === 'zh') return zh;
+      var d = DICT[current];
+      return (d && d[zh]) || zh;
+    }
+    function t(key) {
+      var v = UI[current][key];
+      return v !== undefined ? v : UI.zh[key];
+    }
+
+    function apply(lang) {
+      if (!UI[lang]) lang = 'zh';
+      current = lang;
+      textNodes.forEach(function (o) {
+        var key = o.orig.trim();
+        var out = tr(key);
+        if (out === key) { o.node.nodeValue = o.orig; return; }
+        var lead = o.orig.match(/^\s*/)[0], trail = o.orig.match(/\s*$/)[0];
+        o.node.nodeValue = lead + out + trail;
+      });
+      attrs.forEach(function (o) { o.el.setAttribute(o.attr, tr(o.orig)); });
+      document.title = lang === 'zh' ? origTitle : DICT[lang].__title;
+      document.documentElement.lang = HTML_LANG[lang];
+
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.className = 'lang-btn rounded border px-2 py-0.5 ' + (on ? 'border-line bg-white text-forest' : 'border-transparent hover:text-forest');
+      });
+      try { localStorage.setItem('ecpa-lang', lang); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: lang } }));
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); });
+    });
+
+    window.ECPA_I18N = {
+      t: t, tr: tr, apply: apply,
+      lang: function () { return current; },
+      init: function () {
+        var saved = 'zh';
+        try { saved = localStorage.getItem('ecpa-lang') || 'zh'; } catch (e) {}
+        if (saved !== 'zh') apply(saved);
+      }
+    };
+  })();
+
+  // ---------- Contact form validation ----------
+  (function () {
+    var I = window.ECPA_I18N;
+    var form = document.getElementById('contact-form');
+    var successBox = document.getElementById('form-success');
+    var summary = document.getElementById('error-summary');
+    var submitBtn = document.getElementById('submit-btn');
+    var submitLabel = document.getElementById('submit-label');
+    var msg = document.getElementById('f-message');
+    var counter = document.getElementById('msg-count');
+    var touched = {};
+    var sending = false;
+
+    var chips = document.querySelectorAll('#category-chips .chip');
+    chips.forEach(function (c) { c.setAttribute('data-zh', c.textContent.trim()); });
+    var selectedCategory = chips[0].getAttribute('data-zh');
+
+    var NEUTRAL = ['border-line', 'focus:border-forest', 'focus:ring-forest/10'];
+    var ERROR = ['border-crimson', 'bg-crimson/[0.03]', 'focus:border-crimson', 'focus:ring-crimson/10'];
+    var VALID = ['border-forest/60', 'focus:border-forest', 'focus:ring-forest/10'];
+
+    // Each rule returns null (valid) or [messageKey, arg]
+    var rules = {
+      name: function (v) { v = v.trim(); if (!v) return ['name.req']; if (v.length < 2) return ['name.min']; return null; },
+      email: function (v) { v = v.trim(); if (!v) return ['email.req']; if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return ['email.fmt']; return null; },
+      phone: function (v) { v = v.trim(); if (!v) return null; if (!/^[0-9+\-\s()#]{8,20}$/.test(v)) return ['phone.fmt']; return null; },
+      subject: function (v) { v = v.trim(); if (!v) return ['subject.req']; if (v.length < 4) return ['subject.min']; return null; },
+      message: function (v) { var n = v.trim().length; if (!n) return ['message.req']; if (n < 10) return ['message.min', n]; return null; },
+      consent: function (_, el) { return el.checked ? null : ['consent.req']; }
+    };
+
+    function el(name) { return document.getElementById('f-' + name); }
+    function check(name) { return rules[name](el(name).value, el(name)); }
+    function text(err) {
+      if (!err) return '';
+      var m = I.t(err[0]);
+      return typeof m === 'function' ? m(err[1]) : m;
+    }
+
+    function setState(name, err) {
+      var input = el(name);
+      var field = input.closest('.field');
+      var errEl = document.getElementById('e-' + name);
+      var icon = field.querySelector('.state-icon');
+      var hasValue = input.type === 'checkbox' ? input.checked : input.value.trim() !== '';
+
+      if (input.type !== 'checkbox') {
+        input.classList.remove.apply(input.classList, NEUTRAL.concat(ERROR, VALID));
+        input.classList.add.apply(input.classList, err ? ERROR : (hasValue ? VALID : NEUTRAL));
+      }
+      if (icon) {
+        icon.className = 'state-icon pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[14px] ' +
+          (err ? 'fa-solid fa-circle-exclamation text-crimson' : (hasValue ? 'fa-solid fa-circle-check text-forest' : 'hidden'));
+      }
+      input.setAttribute('aria-invalid', err ? 'true' : 'false');
+      errEl.querySelector('span').textContent = text(err);
+      errEl.classList.toggle('hidden', !err);
+      errEl.classList.toggle('flex', !!err);
+    }
+
+    function validate(name) { var err = check(name); setState(name, err); return err; }
+
+    Object.keys(rules).forEach(function (name) {
+      var input = el(name);
+      var evt = input.type === 'checkbox' ? 'change' : 'input';
+      input.addEventListener('blur', function () {
+        if (input.type === 'checkbox') return;
+        if (input.value.trim() !== '' || touched[name]) { touched[name] = true; validate(name); }
+      });
+      input.addEventListener(evt, function () {
+        if (touched[name] || input.type === 'checkbox') { touched[name] = true; validate(name); refreshSummary(); }
+      });
+    });
+
+    msg.addEventListener('input', function () { counter.textContent = msg.value.length + ' / 1000'; });
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) {
+          c.setAttribute('aria-checked', 'false');
+          c.className = 'chip rounded-full border border-line px-4 py-2 hover:border-forest hover:text-forest';
+        });
+        chip.setAttribute('aria-checked', 'true');
+        chip.className = 'chip rounded-full border border-forest bg-forest px-4 py-2 font-medium text-white';
+        selectedCategory = chip.getAttribute('data-zh');
+      });
+    });
+
+    function failing() { return Object.keys(rules).filter(function (n) { return check(n); }); }
+
+    function renderSummary(errs) {
+      document.getElementById('error-count').textContent = errs.length;
+      var list = document.getElementById('error-list');
+      list.innerHTML = '';
+      errs.forEach(function (n) {
+        var li = document.createElement('li');
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'text-left underline decoration-crimson/40 underline-offset-2 hover:decoration-crimson';
+        b.textContent = '・' + I.t('label.' + n) + (I.lang() === 'zh' ? '：' : ': ') + text(check(n));
+        b.addEventListener('click', function () { el(n).focus(); });
+        li.appendChild(b);
+        list.appendChild(li);
+      });
+      summary.classList.remove('hidden');
+    }
+
+    function refreshSummary() {
+      if (summary.classList.contains('hidden')) return;
+      var errs = failing();
+      if (!errs.length) { summary.classList.add('hidden'); return; }
+      renderSummary(errs);
+    }
+
+    function setSubmitLabel() { submitLabel.textContent = I.t(sending ? 'sending' : 'send'); }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var errs = [];
+      Object.keys(rules).forEach(function (n) { touched[n] = true; if (validate(n)) errs.push(n); });
+
+      if (errs.length) {
+        renderSummary(errs);
+        el(errs[0]).focus({ preventScroll: true });
+        summary.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      summary.classList.add('hidden');
+      sending = true;
+      submitBtn.disabled = true;
+      setSubmitLabel();
+      document.getElementById('submit-icon').className = 'fa-solid fa-spinner fa-spin text-[13px]';
+
+      setTimeout(function () {
+        sending = false;
+        var ref = 'ECPA-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+        document.getElementById('success-ref').textContent = ref;
+        document.getElementById('success-email').textContent = el('email').value.trim();
+        document.getElementById('success-cat').textContent = I.tr(selectedCategory);
+        form.classList.add('hidden');
+        successBox.classList.remove('hidden');
+        successBox.focus();
+        document.getElementById('contact-form-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 1200);
+    });
+
+    document.getElementById('new-message').addEventListener('click', function () {
+      form.reset();
+      touched = {};
+      Object.keys(rules).forEach(function (n) { setState(n, null); });
+      counter.textContent = '0 / 1000';
+      submitBtn.disabled = false;
+      sending = false;
+      setSubmitLabel();
+      document.getElementById('submit-icon').className = 'fa-solid fa-paper-plane text-[13px]';
+      summary.classList.add('hidden');
+      successBox.classList.add('hidden');
+      form.classList.remove('hidden');
+      el('name').focus();
+    });
+
+    // Re-render dynamic messages whenever the language changes
+    document.addEventListener('langchange', function () {
+      Object.keys(rules).forEach(function (n) { if (touched[n]) validate(n); });
+      refreshSummary();
+      setSubmitLabel();
+      document.getElementById('success-cat').textContent = I.tr(selectedCategory);
+    });
+
+    setSubmitLabel();
+  })();
+
+  window.ECPA_I18N.init();
+</script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

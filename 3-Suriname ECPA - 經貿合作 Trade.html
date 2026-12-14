@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>經貿合作｜蘇里南共和國經濟文化促進會</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        canvas: '#F6F8F7',
+        forest: { DEFAULT: '#1B5E3A', light: '#2A7A4F' },
+        emerald: { deep: '#103823' },
+        ink: '#17201B',
+        slate2: '#526058',
+        line: '#E3E8E5',
+        gold: { DEFAULT: '#D4AF37', tint: '#FDF8E7', dark: '#A8871F' },
+        crimson: { DEFAULT: '#B40A2D', hover: '#8F0824' },
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', '"Noto Serif TC"', 'serif'],
+        sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(16,56,35,0.04), 0 8px 24px -8px rgba(16,56,35,0.10)',
+        lift: '0 2px 4px rgba(16,56,35,0.05), 0 20px 40px -16px rgba(16,56,35,0.20)',
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-size: 16px; line-height: 1.65; overflow-wrap: break-word; }
+  @media (max-width: 639px) { body { hyphens: auto; } }
+  .eyebrow { letter-spacing: .18em; }
+  #sector-list { hyphens: auto; }
+  #main-nav .group.open > div { visibility: visible; opacity: 1; }
+</style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+<div id="flag-stripe" class="flex h-[3px] w-full">
+  <div class="flex-[3] bg-forest"></div><div class="flex-1 bg-white"></div><div class="flex-[2] bg-crimson"></div><div class="flex-1 bg-white"></div><div class="flex-[3] bg-forest"></div>
+</div>
+
+<div id="utility-bar" class="hidden border-b border-line bg-canvas md:block">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between px-6 py-2 text-[13px] text-slate2 lg:px-8">
+    <div class="flex items-center gap-6">
+      <span class="flex items-center gap-2"><i class="fa-regular fa-envelope text-forest"></i>info@aiccdc1.org</span>
+      <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[11px] text-forest"></i>+852 2332 9282</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="hover:text-forest">媒體中心</a><span class="h-3 w-px bg-line"></span>
+      <div id="lang-switch" class="flex items-center gap-1 font-medium" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header id="header" class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+  <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-6 px-6 py-4 lg:px-8">
+    <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" id="logo" class="flex min-w-0 items-center gap-3">
+      <div class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-forest">
+        <div class="absolute inset-[5px] rounded-full border border-gold/60"></div>
+        <i class="fa-solid fa-star text-[15px] text-gold"></i>
+      </div>
+      <div class="flex min-h-[55px] min-w-0 flex-col justify-center leading-tight">
+        <div class="font-['Noto_Serif_TC'] text-[15px] font-semibold tracking-wide text-ink sm:text-[17px]">蘇里南共和國經濟文化促進會</div>
+        <div class="max-w-[200px] whitespace-normal text-[10px] font-medium uppercase tracking-[0.08em] text-slate2 sm:max-w-none sm:whitespace-nowrap">Suriname Economic &amp; Cultural Promotion Assn.</div>
+      </div>
+    </a>
+    <nav id="main-nav" class="hidden items-center gap-0.5 whitespace-nowrap text-[15px] font-medium text-ink xl:flex">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" aria-current="page" class="relative flex items-center gap-1.5 whitespace-nowrap px-3 py-2 text-forest after:absolute after:inset-x-3 after:-bottom-[17px] after:h-[2px] after:bg-gold">經貿合作 <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+      <div class="group relative">
+        <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="flex items-center gap-1.5 whitespace-nowrap px-3 py-2 hover:text-forest">文化交流 <i class="fa-solid fa-chevron-down text-[10px] text-slate2"></i></a>
+        <div class="invisible absolute left-0 top-full z-50 w-[180px] rounded-lg border border-line bg-white p-1.5 opacity-0 shadow-soft transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+          <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">文化交流</a>
+          <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="block rounded px-3 py-2 text-[14px] hover:bg-canvas hover:text-forest">認識蘇里南</a>
+        </div>
+      </div>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="whitespace-nowrap px-3 py-2 hover:text-forest">聯絡我們</a>
+    </nav>
+    <div class="flex shrink-0 items-center gap-3">
+      <button class="hidden h-10 w-10 items-center justify-center rounded-full border border-line text-slate2 hover:border-forest hover:text-forest md:flex" aria-label="搜尋"><i class="fa-solid fa-magnifying-glass text-sm"></i></button>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hidden whitespace-nowrap rounded-md bg-crimson px-5 py-2.5 text-[14px] font-semibold text-white transition hover:bg-crimson-hover sm:inline-flex">加入會員</a>
+      <button id="menu-btn" class="flex h-10 w-10 items-center justify-center rounded-md border border-line xl:hidden" aria-label="選單"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-line bg-white px-6 py-4 xl:hidden">
+    <div class="grid gap-1 text-[15px] font-medium">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="rounded px-3 py-2">首頁</a>
+      <a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="rounded px-3 py-2">關於本會</a>
+      <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" aria-current="page" class="rounded bg-canvas px-3 py-2 text-forest">經貿合作</a>
+      <a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="rounded px-3 py-2">文化交流</a>
+      <a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="rounded px-3 py-2 pl-6 text-[14px] text-slate2"><span class="mr-1.5 text-slate2/70">↳</span>認識蘇里南</a>
+      <a href="7-Suriname%20ECPA%20-%20%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF%20News.html" class="rounded px-3 py-2">最新消息</a>
+      <a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="rounded px-3 py-2">會刊 2026</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="rounded px-3 py-2">聯絡我們</a>
+      <a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="mt-2 rounded-md bg-crimson px-3 py-2.5 text-center text-white">加入會員</a>
+      <div id="lang-switch-mobile" class="mt-3 flex items-center justify-center gap-2 text-[14px] font-medium text-slate2" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true" class="lang-btn rounded border border-line bg-white px-2 py-0.5 text-forest" data-i18n-skip>繁中</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>EN</button>
+        <button type="button" data-lang="nl" lang="nl" aria-pressed="false" class="lang-btn rounded border border-transparent px-2 py-0.5 hover:text-forest" data-i18n-skip>NL</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Page hero -->
+<section id="page-hero" class="relative overflow-hidden bg-emerald-deep">
+  <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/gen_b0169ea4cb_07e0d83d6e22fc48.png" alt="帕拉馬利博港口貨櫃碼頭" class="absolute inset-0 h-full w-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-emerald-deep via-emerald-deep/90 to-emerald-deep/30"></div>
+  <div class="relative mx-auto w-full max-w-[1280px] px-6 pb-20 pt-16 lg:px-8 lg:pb-24 lg:pt-20">
+    <nav id="breadcrumb" class="flex items-center gap-2 text-[13px] text-white/60" aria-label="breadcrumb">
+      <a href="1-Suriname%20ECPA%20-%20%E9%A6%96%E9%A0%81%20Home.html" class="hover:text-white">首頁</a><i class="fa-solid fa-chevron-right text-[9px]"></i><span class="text-gold">經貿合作</span>
+    </nav>
+    <div class="mt-10 max-w-[680px]">
+      <div class="mb-6 flex items-center gap-3"><span class="h-px w-10 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold">Trade &amp; Investment</span></div>
+      <h1 class="font-['Noto_Serif_TC'] text-[40px] font-semibold leading-[1.25] text-white lg:text-[54px]">經貿合作</h1>
+      <p class="mt-6 max-w-[560px] text-[17px] leading-[1.8] text-white/80">從市場研究、投資諮詢到商機媒合與實地考察，本會協助企業對接蘇里南政府部門與業界，推動項目落地。</p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#matching-form" class="inline-flex items-center gap-2.5 rounded-md bg-crimson px-7 py-3.5 text-[15px] font-semibold text-white shadow-lg shadow-black/20 hover:bg-crimson-hover">申請商機媒合 <i class="fa-solid fa-arrow-right text-[13px]"></i></a>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="sub-nav" class="border-b border-line bg-white">
+  <div class="mx-auto flex w-full max-w-[1280px] gap-8 overflow-x-auto px-6 text-[15px] font-medium text-slate2 lg:px-8">
+    <a href="#services" class="whitespace-nowrap border-b-2 border-gold py-5 text-forest">服務項目</a>
+    <a href="#advantages" class="whitespace-nowrap border-b-2 border-transparent py-5 hover:text-forest">投資優勢</a>
+    <a href="#opportunities" class="whitespace-nowrap border-b-2 border-transparent py-5 hover:text-forest">重點產業</a>
+    <a href="#process" class="whitespace-nowrap border-b-2 border-transparent py-5 hover:text-forest">媒合流程</a>
+    <a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="whitespace-nowrap border-b-2 border-transparent py-5 hover:text-forest">市場報告</a>
+    <a href="#matching-form" class="whitespace-nowrap border-b-2 border-transparent py-5 hover:text-forest">線上申請</a>
+  </div>
+</div>
+
+<!-- Services -->
+<section id="services" class="bg-white py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="max-w-[640px]">
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Our Services</span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">四大服務，陪伴企業<br>走進南美市場</h2>
+    </div>
+    <div id="service-grid" class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+      <div class="flex flex-col rounded-xl border border-line bg-white p-7 transition hover:border-forest/30 hover:shadow-lift">
+        <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-comments-dollar"></i></div>
+        <h3 class="mt-6 text-[19px] font-semibold">投資諮詢</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-slate2">提供法規、稅制、土地及勞動政策等專業諮詢。</p>
+        <ul class="mt-5 space-y-2 border-t border-line pt-5 text-[14px]">
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>公司設立程序</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>投資獎勵與稅務</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>當地律師與會計轉介</li>
+        </ul>
+      </div>
+      <div class="flex flex-col rounded-xl border border-line bg-white p-7 transition hover:border-forest/30 hover:shadow-lift">
+        <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-regular fa-handshake"></i></div>
+        <h3 class="mt-6 text-[19px] font-semibold">商機媒合</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-slate2">依需求篩選當地合作夥伴，安排一對一洽談。</p>
+        <ul class="mt-5 space-y-2 border-t border-line pt-5 text-[14px]">
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>買主與代理商搜尋</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>合資與技術合作</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>線上及實體洽談</li>
+        </ul>
+      </div>
+      <div class="flex flex-col rounded-xl border border-line bg-white p-7 transition hover:border-forest/30 hover:shadow-lift">
+        <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-plane-departure"></i></div>
+        <h3 class="mt-6 text-[19px] font-semibold">經貿考察團</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-slate2">每年籌組產業考察團，實地拜會政府與企業。</p>
+        <ul class="mt-5 space-y-2 border-t border-line pt-5 text-[14px]">
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>官方機關拜會</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>工廠與園區參訪</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>簽證與行程協助</li>
+        </ul>
+      </div>
+      <div class="flex flex-col rounded-xl border border-line bg-white p-7 transition hover:border-forest/30 hover:shadow-lift">
+        <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-forest text-white"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <h3 class="mt-6 text-[19px] font-semibold">市場研究</h3>
+        <p class="mt-2 text-[14px] leading-relaxed text-slate2">定期出版產業報告與市場快訊，掌握最新動態。</p>
+        <ul class="mt-5 space-y-2 border-t border-line pt-5 text-[14px]">
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>產業深度報告</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>月度經貿快訊</li>
+          <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-[11px] text-gold-dark"></i>客製化市場調查</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Advantages -->
+<section id="advantages" class="relative overflow-hidden bg-emerald-deep py-24 text-white">
+  <div class="absolute -left-24 -bottom-24 h-[420px] w-[420px] rounded-full border border-gold/15"></div>
+  <div class="relative mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-14 px-6 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-5">
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold">Why Suriname</span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">為什麼選擇蘇里南？</h2>
+      <p class="mt-5 text-[17px] text-white/70">蘇里南人口 65.7 萬，2025 年 GDP 45 億美元，森林覆蓋率 93%，近海油氣即將開發，基建需求龐大。</p>
+      <div class="mt-10 space-y-6">
+        <div class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-gold"><i class="fa-solid fa-map-location-dot"></i></div><div class="min-w-0"><div class="font-semibold">戰略區位</div><p class="text-[15px] text-white/60">南美洲與加勒比海雙市場門戶。</p></div></div>
+        <div class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-gold"><i class="fa-solid fa-gem"></i></div><div class="min-w-0"><div class="font-semibold">資源豐富</div><p class="text-[15px] text-white/60">黃金、石油、林木與肥沃農地。</p></div></div>
+        <div class="flex gap-4"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-gold"><i class="fa-solid fa-language"></i></div><div class="min-w-0"><div class="font-semibold">多語環境</div><p class="text-[15px] text-white/60">荷語為官方語言，英語廣泛通行，華語社群活躍。</p></div></div>
+      </div>
+    </div>
+    <div id="adv-figures" class="grid grid-cols-2 gap-px self-start overflow-hidden rounded-xl border border-white/10 bg-white/10 lg:col-span-7">
+      <div class="bg-emerald-deep p-8"><div class="text-[13px] text-white/60">2025 年 GDP</div><div class="mt-2 font-serif text-[38px] font-semibold">45<span class="text-[20px] text-gold"> 億美元</span></div></div>
+      <div class="bg-emerald-deep p-8"><div class="text-[13px] text-white/60">森林覆蓋率</div><div class="mt-2 font-serif text-[38px] font-semibold">93<span class="text-[20px] text-gold">%</span></div></div>
+      <div class="bg-emerald-deep p-8"><div class="text-[13px] text-white/60">中蘇貿易額</div><div class="mt-2 text-[22px] font-semibold">4.24 億美元</div></div>
+      <div class="bg-emerald-deep p-8"><div class="text-[13px] text-white/60">貿易增長</div><div class="mt-2 text-[22px] font-semibold">10.4%</div><div class="text-[13px] text-white/50">2024 年，同比增長</div></div>
+      <div class="col-span-2 flex flex-col items-start justify-between gap-4 bg-forest p-8 sm:flex-row sm:items-center">
+        <div><div class="font-semibold">需要更完整的投資環境資料？</div><p class="text-[14px] text-white/70">參閱《對外投資合作國別指南－蘇里南（2025 年版）》</p></div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Opportunities -->
+<section id="opportunities" class="bg-canvas py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div class="max-w-[640px]">
+        <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Key Sectors</span></div>
+        <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">重點產業商機</h2>
+      </div>
+      <p class="max-w-[420px] text-[15px] text-slate2">結合香港產業優勢與蘇里南發展需求，本會鎖定六大合作領域。</p>
+    </div>
+    <div id="sector-list" class="mt-12 divide-y divide-line overflow-hidden rounded-xl border border-line bg-white">
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">01</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-wheat-awn"></i></div><div class="min-w-0"><div class="font-semibold">農業與食品加工</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Agribusiness</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">稻作機械化</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">冷鏈物流</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">熱帶水果加工</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-crimson/10 px-2.5 py-1 text-[12px] font-semibold text-crimson">高度推薦</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">02</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-oil-well"></i></div><div class="min-w-0"><div class="font-semibold">能源與礦產</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Energy &amp; Mining</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">油服供應鏈</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">太陽能微電網</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">礦業設備</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-crimson/10 px-2.5 py-1 text-[12px] font-semibold text-crimson">高度推薦</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">03</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-tree"></i></div><div class="min-w-0"><div class="font-semibold">林業與永續發展</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Forestry</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">碳權交易</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">認證木材</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">生態保育科技</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-gold-tint px-2.5 py-1 text-[12px] font-semibold text-gold-dark">成長潛力</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">04</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-earth-americas"></i></div><div class="min-w-0"><div class="font-semibold">觀光與生態旅遊</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Eco-Tourism</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">雨林生態旅宿</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">旅遊平台</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">文化遺產導覽</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-gold-tint px-2.5 py-1 text-[12px] font-semibold text-gold-dark">成長潛力</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">05</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-ship"></i></div><div class="min-w-0"><div class="font-semibold">物流與港口建設</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Logistics</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">港埠自動化</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">倉儲管理系統</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">道路工程</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-canvas px-2.5 py-1 text-[12px] font-semibold text-slate2">持續關注</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+      <div  class="group grid items-center gap-5 p-6 transition hover:bg-canvas md:grid-cols-12 lg:p-7">
+        <div class="flex items-center gap-4 md:col-span-4"><span class="font-serif text-[15px] text-slate2/60">06</span><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-forest/10 text-forest"><i class="fa-solid fa-microchip"></i></div><div class="min-w-0"><div class="font-semibold">數字與藍色經濟</div><div class="text-[12px] uppercase tracking-[0.1em] text-slate2" data-i18n-hide>Digital &amp; Blue Economy</div></div></div>
+        <div class="flex flex-wrap gap-2 md:col-span-6"><span class="rounded-full border border-line px-3 py-1 text-[13px]">數字經濟</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">藍色經濟</span><span class="rounded-full border border-line px-3 py-1 text-[13px]">智慧城市</span></div>
+        <div class="flex items-center justify-between md:col-span-2 md:justify-end md:gap-4"><span class="rounded bg-crimson/10 px-2.5 py-1 text-[12px] font-semibold text-crimson">高度推薦</span><i class="fa-solid fa-arrow-right text-[13px] text-slate2 transition group-hover:translate-x-1 group-hover:text-forest"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process" class="bg-white py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="mx-auto max-w-[640px] text-center">
+      <div class="mb-5 flex items-center justify-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">How It Works</span><span class="h-px w-8 bg-gold"></span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">商機媒合流程</h2>
+      <p class="mt-4 text-[17px] text-slate2">提交需求後，本會按項目性質安排對接。</p>
+    </div>
+    <ol id="steps" class="relative mt-16 grid gap-8 md:grid-cols-5">
+      <div class="absolute left-[10%] right-[10%] top-7 hidden h-px bg-line md:block"></div>
+      <li class="relative text-center"><div class="relative mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-forest font-serif text-[20px] font-semibold text-white ring-8 ring-white">1</div><h3 class="mt-5 font-semibold">線上申請</h3><p class="mt-1 text-[14px] text-slate2">填寫企業資料與合作需求</p></li>
+      <li class="relative text-center"><div class="relative mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-forest font-serif text-[20px] font-semibold text-white ring-8 ring-white">2</div><h3 class="mt-5 font-semibold">需求訪談</h3><p class="mt-1 text-[14px] text-slate2">秘書處與您確認需求</p></li>
+      <li class="relative text-center"><div class="relative mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-forest font-serif text-[20px] font-semibold text-white ring-8 ring-white">3</div><h3 class="mt-5 font-semibold">夥伴篩選</h3><p class="mt-1 text-[14px] text-slate2">按項目篩選政府與業界對象</p></li>
+      <li class="relative text-center"><div class="relative mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-forest font-serif text-[20px] font-semibold text-white ring-8 ring-white">4</div><h3 class="mt-5 font-semibold">安排會晤</h3><p class="mt-1 text-[14px] text-slate2">線上或實地一對一洽談</p></li>
+      <li class="relative text-center"><div class="relative mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-gold font-serif text-[20px] font-semibold text-white ring-8 ring-white"><i class="fa-solid fa-check text-[18px]"></i></div><h3 class="mt-5 font-semibold">後續追蹤</h3><p class="mt-1 text-[14px] text-slate2">協助簽約與落地服務</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Reports -->
+<section id="reports" class="bg-canvas py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
+    <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <div>
+        <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Market Insights</span></div>
+        <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35] lg:text-[42px]">市場研究報告</h2>
+      </div>
+      
+    </div>
+    <div id="report-grid" class="mt-12 grid gap-6 md:grid-cols-3">
+      <div  class="group overflow-hidden rounded-xl border border-line bg-white transition hover:shadow-lift">
+        <div class="relative flex h-44 flex-col justify-between overflow-hidden bg-forest p-6 text-white">
+          <div class="absolute -right-6 -top-6 h-32 w-32 rounded-full border border-gold/30"></div>
+          <span class="eyebrow text-[10px] font-semibold uppercase text-gold">Publication · 2026</span>
+          <div class="font-['Noto_Serif_TC'] text-[20px] font-semibold leading-snug">會刊 2026<br>會刊及政策文件</div>
+        </div>
+        <div class="flex items-center justify-between p-5 text-[13px] text-slate2"><span>124 頁 · 2026.12</span><span class="rounded bg-forest/10 px-2 py-0.5 font-semibold text-forest">免費</span></div>
+      </div>
+      <div  class="group overflow-hidden rounded-xl border border-line bg-white transition hover:shadow-lift">
+        <div class="relative flex h-44 flex-col justify-between overflow-hidden bg-emerald-deep p-6 text-white">
+          <div class="absolute -right-6 -top-6 h-32 w-32 rounded-full border border-gold/30"></div>
+          <span class="eyebrow text-[10px] font-semibold uppercase text-gold">Sector Study</span>
+          <div class="font-['Noto_Serif_TC'] text-[20px] font-semibold leading-snug">《中國對拉丁美洲和加勒比<br>政策文件》專題摘錄</div>
+        </div>
+        <div class="flex items-center justify-between p-5 text-[13px] text-slate2"><span>線上瀏覽 · 2025.12</span><span class="flex items-center gap-1.5 rounded bg-gold-tint px-2 py-0.5 font-semibold text-gold-dark"><i class="fa-solid fa-lock text-[10px]"></i>線上閱覽</span></div>
+      </div>
+      <div  class="group overflow-hidden rounded-xl border border-line bg-white transition hover:shadow-lift">
+        <div class="relative flex h-44 flex-col justify-between overflow-hidden bg-gold-dark p-6 text-white">
+          <div class="absolute -right-6 -top-6 h-32 w-32 rounded-full border border-white/30"></div>
+          <span class="eyebrow text-[10px] font-semibold uppercase text-white/80">Sector Study</span>
+          <div class="font-['Noto_Serif_TC'] text-[20px] font-semibold leading-snug">《對外投資合作國別指南<br>－蘇里南（2025 年版）》</div>
+        </div>
+        <div class="flex items-center justify-between p-5 text-[13px] text-slate2"><span>線上瀏覽 · 2025</span><span class="flex items-center gap-1.5 rounded bg-gold-tint px-2 py-0.5 font-semibold text-gold-dark"><i class="fa-solid fa-lock text-[10px]"></i>線上閱覽</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Matching form -->
+<section id="matching-form" class="bg-white py-24">
+  <div class="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-12 px-6 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-4">
+      <div class="mb-5 flex items-center gap-3"><span class="h-px w-8 bg-gold"></span><span class="eyebrow text-[12px] font-semibold uppercase text-gold-dark">Apply Online</span></div>
+      <h2 class="font-['Noto_Serif_TC'] text-[34px] font-semibold leading-[1.35]">商機媒合申請</h2>
+      <p class="mt-4 text-[16px] text-slate2">請填寫表單，經貿發展組專員將於 3 個工作天內與您聯繫。</p>
+      <div id="contact-person" class="mt-10 rounded-xl border border-line bg-canvas p-6">
+        <div class="flex items-center gap-4">
+          <img data-avatar="Hong Kong woman, mid 30s, shoulder-length dark hair, light blue shirt, friendly smile; professional studio portrait photo" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/gen/55cfd1a825fae1fb/41adbe759e313d5d229a52034e84f533-5260cc1b.jpg" alt="秘書處" class="h-14 w-14 rounded-full object-cover">
+          <div><div class="font-semibold">秘書處</div><div class="text-[13px] text-slate2">經貿發展組</div></div>
+        </div>
+        <ul class="mt-5 space-y-2 text-[14px] text-slate2">
+          <li class="flex items-center gap-3"><i class="fa-solid fa-phone w-4 text-forest"></i>+852 2332 9282 #201</li>
+          <li class="flex items-center gap-3"><i class="fa-regular fa-envelope w-4 text-forest"></i>info@aiccdc1.org</li>
+        </ul>
+      </div>
+    </div>
+    <form id="apply-form" class="rounded-2xl border border-line p-8 shadow-soft lg:col-span-8 lg:p-10">
+      <div class="grid gap-6 sm:grid-cols-2">
+        <div><label class="text-[14px] font-semibold">公司名稱 <span class="text-crimson">*</span></label><input type="text" placeholder="例：寰宇農業科技股份有限公司" class="mt-2 h-12 w-full rounded-md border border-line px-4 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></div>
+        <div><label class="text-[14px] font-semibold">商業登記號碼</label><input type="text" placeholder="8 碼數字" class="mt-2 h-12 w-full rounded-md border border-line px-4 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></div>
+        <div><label class="text-[14px] font-semibold">聯絡人 <span class="text-crimson">*</span></label><input type="text" placeholder="姓名 / 職稱" class="mt-2 h-12 w-full rounded-md border border-line px-4 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></div>
+        <div><label class="text-[14px] font-semibold">電子郵件 <span class="text-crimson">*</span></label><input type="email" placeholder="name@company.com" class="mt-2 h-12 w-full rounded-md border border-line px-4 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></div>
+        <div class="sm:col-span-2"><label class="text-[14px] font-semibold">產業類別 <span class="text-crimson">*</span></label>
+          <div class="relative mt-2"><select class="h-12 w-full appearance-none rounded-md border border-line bg-white px-4 text-[15px] text-slate2 focus:border-forest focus:outline-none"><option>請選擇產業類別</option><option>農業與食品加工</option><option>能源與礦產</option><option>林業與永續發展</option><option>觀光與生態旅遊</option><option>物流與港口建設</option><option>數位與醫療科技</option></select><i class="fa-solid fa-chevron-down pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[12px] text-slate2"></i></div>
+        </div>
+        <div class="sm:col-span-2"><label class="text-[14px] font-semibold">合作類型（可複選）</label>
+          <div class="mt-3 flex flex-wrap gap-3 text-[14px]">
+            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-forest bg-forest/5 px-4 py-2 text-forest"><input type="checkbox" checked class="accent-[#1B5E3A]">產品出口</label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-line px-4 py-2"><input type="checkbox" class="accent-[#1B5E3A]">尋找代理商</label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-forest bg-forest/5 px-4 py-2 text-forest"><input type="checkbox" checked class="accent-[#1B5E3A]">技術合作</label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-line px-4 py-2"><input type="checkbox" class="accent-[#1B5E3A]">直接投資</label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-full border border-line px-4 py-2"><input type="checkbox" class="accent-[#1B5E3A]">參加考察團</label>
+          </div>
+        </div>
+        <div class="sm:col-span-2"><label class="text-[14px] font-semibold">需求說明</label><textarea rows="4" placeholder="請簡述貴公司產品／服務及希望尋找的合作對象" class="mt-2 w-full rounded-md border border-line px-4 py-3 text-[15px] focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/10"></textarea></div>
+      </div>
+      <div class="mt-8 flex flex-col items-start justify-between gap-5 border-t border-line pt-6 sm:flex-row sm:items-center">
+        <label class="flex items-start gap-2 text-[13px] text-slate2"><input type="checkbox" class="mt-1 accent-[#1B5E3A]">我已閱讀並同意本會隱私權政策，並同意資料用於媒合服務。</label>
+        <button type="button" class="inline-flex shrink-0 items-center gap-2 rounded-md bg-crimson px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-crimson-hover">送出申請 <i class="fa-solid fa-paper-plane text-[13px]"></i></button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="footer" class="bg-emerald-deep text-white/70">
+  <div class="mx-auto w-full max-w-[1280px] px-6 pb-10 pt-20 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-3">
+          <div class="relative flex h-11 w-11 items-center justify-center rounded-full bg-white/10"><div class="absolute inset-[5px] rounded-full border border-gold/50"></div><i class="fa-solid fa-star text-[15px] text-gold"></i></div>
+          <div class="leading-tight"><div class="font-['Noto_Serif_TC'] text-[16px] font-semibold text-white">蘇里南共和國經濟文化促進會</div><div class="text-[10px] uppercase tracking-[0.14em] text-white/50">Suriname ECPA</div></div>
+        </div>
+        <p class="mt-6 max-w-[340px] text-[14px] leading-relaxed">促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。</p>
+      </div>
+      <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-5">
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">關於本會</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">宗旨與沿革</a></li><li><a href="2-Suriname%20ECPA%20-%20%E9%97%9C%E6%96%BC%E6%9C%AC%E6%9C%83%20About.html" class="hover:text-white">組織架構</a></li><li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">理監事名單</a></li><li><a href="8-Suriname%20ECPA%20-%20%E6%9C%83%E5%88%8A%20Journal.html" class="hover:text-white">年度報告</a></li></ul></div>
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">服務項目</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">投資諮詢</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">商機媒合</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">經貿考察</a></li><li><a href="4-Suriname%20ECPA%20-%20%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20Culture.html" class="hover:text-white">文化活動</a></li></ul></div>
+        <div><h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">資源</h4><ul class="mt-5 space-y-3 text-[14px]"><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">市場報告</a></li><li><a href="3-Suriname%20ECPA%20-%20%E7%B6%93%E8%B2%BF%E5%90%88%E4%BD%9C%20Trade.html" class="hover:text-white">法規資訊</a></li><li><a href="5-Suriname%20ECPA%20-%20%E8%AA%8D%E8%AD%98%E8%98%87%E9%87%8C%E5%8D%97%20Suriname.html" class="hover:text-white">簽證須知</a></li><li><a href="6-Suriname%20ECPA%20-%20%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91%20Contact.html" class="hover:text-white">常見問題</a></li></ul></div>
+      </div>
+      <div class="lg:col-span-3">
+        <h4 class="text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">聯絡資訊</h4>
+        <ul class="mt-5 space-y-4 text-[14px]">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-gold/80"></i>香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-gold/80"></i>+852 2332 9282</li>
+          <li class="flex gap-3"><i class="fa-regular fa-envelope mt-1 text-gold/80"></i>info@aiccdc1.org</li>
+          <li class="flex gap-3"><i class="fa-regular fa-clock mt-1 text-gold/80"></i>週一至週五 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-[13px] text-white/50 md:flex-row md:items-center">
+      <p>© 2026 蘇里南共和國經濟文化促進會 Suriname Economic &amp; Cultural Promotion Association. All rights reserved.</p>
+    </div>
+  </div>
+  <div class="flex h-[3px] w-full"><div class="flex-[3] bg-forest"></div><div class="flex-1 bg-white/80"></div><div class="flex-[2] bg-crimson"></div><div class="flex-1 bg-white/80"></div><div class="flex-[3] bg-forest"></div></div>
+</footer>
+
+<script>
+  document.getElementById('menu-btn').addEventListener('click', function () {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+
+  // ---------- i18n: 繁中 / EN / NL ----------
+  (function () {
+    var DICT = {"en":{"__title":"Trade | Suriname Economic & Cultural Promotion Association","經貿合作｜蘇里南共和國經濟文化促進會":"Trade | Suriname Economic & Cultural Promotion Association","媒體中心":"Media Center","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economic & Cultural Promotion Association","首頁":"Home","關於本會":"About Us","經貿合作":"Trade","文化交流":"Culture","認識蘇里南":"Suriname","最新消息":"News","會刊 2026":"Journal 2026","聯絡我們":"Contact","加入會員":"Join Us","從市場研究、投資諮詢到商機媒合與實地考察，本會協助企業對接蘇里南政府部門與業界，推動項目落地。":"From market research and investment advice to business matching and field visits, we help companies reach Surinamese government departments and businesses and get projects done.","申請商機媒合":"Request business matching","服務項目":"Services","投資優勢":"Why Invest","重點產業":"Key Sectors","媒合流程":"Process","市場報告":"Market Reports","線上申請":"Apply online","四大服務，陪伴企業":"Four services to guide your business","走進南美市場":"into South American markets","投資諮詢":"Investment Advisory","提供法規、稅制、土地及勞動政策等專業諮詢。":"Expert advice on regulations, taxation, land and labor policy.","公司設立程序":"Company registration","投資獎勵與稅務":"Incentives & taxation","當地律師與會計轉介":"Local legal & accounting referrals","商機媒合":"Business Matching","依需求篩選當地合作夥伴，安排一對一洽談。":"We shortlist local partners that fit your needs and arrange one-on-one meetings.","買主與代理商搜尋":"Buyer & distributor search","合資與技術合作":"Joint ventures & tech partnerships","線上及實體洽談":"Online & in-person meetings","經貿考察團":"Trade Missions","每年籌組產業考察團，實地拜會政府與企業。":"Annual sector missions with on-site visits to government agencies and companies.","官方機關拜會":"Government meetings","工廠與園區參訪":"Factory & park visits","簽證與行程協助":"Visa & itinerary support","市場研究":"Market Research","定期出版產業報告與市場快訊，掌握最新動態。":"Regular sector reports and market briefings to keep you up to date.","產業深度報告":"In-depth sector reports","月度經貿快訊":"Monthly trade briefs","客製化市場調查":"Custom market studies","為什麼選擇蘇里南？":"Why Suriname?","蘇里南人口 65.7 萬，2025 年 GDP 45 億美元，森林覆蓋率 93%，近海油氣即將開發，基建需求龐大。":"Suriname has 657,000 people, a 2025 GDP of US$4.5 billion and 93% forest cover. Offshore oil and gas is about to be developed and infrastructure needs are large.","戰略區位":"Strategic location","南美洲與加勒比海雙市場門戶。":"A gateway to both South American and Caribbean markets.","資源豐富":"Abundant resources","黃金、石油、林木與肥沃農地。":"Gold, oil, timber and fertile farmland.","多語環境":"Multilingual","荷語為官方語言，英語廣泛通行，華語社群活躍。":"Dutch is the official language, English is widely spoken and there's an active Chinese-speaking community.","2025 年 GDP":"2025 GDP","億美元":"US$ billion","森林覆蓋率":"Forest cover","中蘇貿易額":"China–Suriname trade","4.24 億美元":"US$424 million","貿易增長":"Trade growth","2024 年，同比增長":"2024, year on year","需要更完整的投資環境資料？":"Need more detail on the investment climate?","參閱《對外投資合作國別指南－蘇里南（2025 年版）》":"See the Country Guide for Outward Investment – Suriname (2025 edition)","重點產業商機":"Sector Opportunities","結合香港產業優勢與蘇里南發展需求，本會鎖定六大合作領域。":"Combining Hong Kong's industrial strengths with Suriname's development needs, we focus on six key sectors.","農業與食品加工":"Agriculture & Food Processing","稻作機械化":"Rice mechanization","冷鏈物流":"Cold-chain logistics","熱帶水果加工":"Tropical fruit processing","高度推薦":"Top pick","能源與礦產":"Energy & Mining","油服供應鏈":"Oilfield services","太陽能微電網":"Solar microgrids","礦業設備":"Mining equipment","林業與永續發展":"Forestry & Sustainability","碳權交易":"Carbon trading","認證木材":"Certified timber","生態保育科技":"Conservation tech","成長潛力":"High potential","觀光與生態旅遊":"Tourism & Eco-Tourism","雨林生態旅宿":"Rainforest eco-lodges","旅遊平台":"Travel platforms","文化遺產導覽":"Heritage tours","物流與港口建設":"Logistics & Ports","港埠自動化":"Port automation","倉儲管理系統":"Warehouse systems","道路工程":"Road construction","持續關注":"Watch list","數字與藍色經濟":"Digital & Blue Economy","數字經濟":"Digital economy","藍色經濟":"Blue economy","智慧城市":"Smart city","商機媒合流程":"Business Matching Process","提交需求後，本會按項目性質安排對接。":"After you send your request, we arrange matching by project type.","填寫企業資料與合作需求":"Share your company profile and needs","需求訪談":"Needs interview","秘書處與您確認需求":"The Secretariat confirms your needs","夥伴篩選":"Partner shortlist","按項目篩選政府與業界對象":"We shortlist government and business partners for the project","安排會晤":"Meetings","線上或實地一對一洽談":"One-on-one, online or on site","後續追蹤":"Follow-up","協助簽約與落地服務":"Support with contracts and market entry","市場研究報告":"Market Research Reports","會刊及政策文件":"Journal & policy documents","124 頁 · 2026.12":"124 pages · 2026.12","免費":"Free","《中國對拉丁美洲和加勒比":"China's Policy Paper on Latin America","政策文件》專題摘錄":"and the Caribbean – excerpts","線上瀏覽 · 2025.12":"Read online · 2025.12","線上閱覽":"Read online","《對外投資合作國別指南":"Country Guide for Outward Investment","－蘇里南（2025 年版）》":"– Suriname (2025 edition)","線上瀏覽 · 2025":"Read online · 2025","商機媒合申請":"Business Matching Request","請填寫表單，經貿發展組專員將於 3 個工作天內與您聯繫。":"Complete the form and our Trade Development team will contact you within 3 working days.","秘書處":"Secretariat","經貿發展組":"Trade Development","公司名稱":"Company name","商業登記號碼":"Business registration number","聯絡人":"Contact person","電子郵件":"Email","產業類別":"Sector","請選擇產業類別":"Select a sector","數位與醫療科技":"Digital & Health Tech","合作類型（可複選）":"Type of cooperation (select all that apply)","產品出口":"Export","尋找代理商":"Find a distributor","技術合作":"Tech partnership","直接投資":"Direct investment","參加考察團":"Join a trade mission","需求說明":"Your needs","我已閱讀並同意本會隱私權政策，並同意資料用於媒合服務。":"I have read and agree to the Privacy Policy and consent to my data being used for matching services.","送出申請":"Submit request","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Promoting trade, investment, cultural and educational exchange between Mainland China, Hong Kong and the Republic of Suriname, and building a regular platform for official dialogue and private-sector cooperation.","宗旨與沿革":"Mission & History","組織架構":"Organization","理監事名單":"Board Members","年度報告":"Annual Reports","經貿考察":"Trade Missions","文化活動":"Cultural Events","資源":"Resources","法規資訊":"Regulations","簽證須知":"Visa Information","常見問題":"FAQ","聯絡資訊":"Contact Info","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","週一至週五 09:00–18:00":"Mon–Fri 09:00–18:00","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economic & Cultural Promotion Association. All rights reserved.","搜尋":"Search","選單":"Menu","例：寰宇農業科技股份有限公司":"e.g. Global AgriTech Ltd.","8 碼數字":"8-digit number","姓名 / 職稱":"Name / Title","請簡述貴公司產品／服務及希望尋找的合作對象":"Briefly describe your products or services and the partners you seek"},"nl":{"__title":"Handel | Suriname Economische en Culturele Promotievereniging","經貿合作｜蘇里南共和國經濟文化促進會":"Handel | Suriname Economische en Culturele Promotievereniging","媒體中心":"Mediacentrum","繁中":"繁中","蘇里南共和國經濟文化促進會":"Suriname Economische en Culturele Promotievereniging","首頁":"Home","關於本會":"Over ons","經貿合作":"Handel","文化交流":"Cultuur","認識蘇里南":"Suriname","最新消息":"Nieuws","會刊 2026":"Tijdschrift 2026","聯絡我們":"Contact","加入會員":"Lid worden","從市場研究、投資諮詢到商機媒合與實地考察，本會協助企業對接蘇里南政府部門與業界，推動項目落地。":"Van marktonderzoek en investeringsadvies tot zakelijke matching en veldbezoeken: wij helpen bedrijven bij contacten met Surinaamse overheidsdiensten en bedrijven en bij de uitvoering van projecten.","申請商機媒合":"Matchmaking aanvragen","服務項目":"Diensten","投資優勢":"Waarom investeren","重點產業":"Kernsectoren","媒合流程":"Werkwijze","市場報告":"Marktrapporten","線上申請":"Online aanvragen","四大服務，陪伴企業":"Vier diensten die uw bedrijf begeleiden","走進南美市場":"naar Zuid-Amerikaanse markten","投資諮詢":"Investeringsadvies","提供法規、稅制、土地及勞動政策等專業諮詢。":"Deskundig advies over regelgeving, belastingen, grond- en arbeidsbeleid.","公司設立程序":"Bedrijfsoprichting","投資獎勵與稅務":"Investeringsprikkels & belastingen","當地律師與會計轉介":"Doorverwijzing naar lokale juristen & accountants","商機媒合":"Zakelijke matchmaking","依需求篩選當地合作夥伴，安排一對一洽談。":"Wij selecteren passende lokale partners en plannen één-op-één gesprekken.","買主與代理商搜尋":"Zoeken naar kopers & distributeurs","合資與技術合作":"Joint ventures & technische samenwerking","線上及實體洽談":"Online & fysieke gesprekken","經貿考察團":"Handelsmissies","每年籌組產業考察團，實地拜會政府與企業。":"Jaarlijkse sectormissies met bezoeken aan overheden en bedrijven.","官方機關拜會":"Overheidsbezoeken","工廠與園區參訪":"Fabrieks- en parkbezoeken","簽證與行程協助":"Hulp bij visum & reisplanning","市場研究":"Marktonderzoek","定期出版產業報告與市場快訊，掌握最新動態。":"Regelmatige sectorrapporten en marktupdates.","產業深度報告":"Diepgaande sectorrapporten","月度經貿快訊":"Maandelijkse handelsupdates","客製化市場調查":"Marktonderzoek op maat","為什麼選擇蘇里南？":"Waarom Suriname?","蘇里南人口 65.7 萬，2025 年 GDP 45 億美元，森林覆蓋率 93%，近海油氣即將開發，基建需求龐大。":"Suriname telt 657.000 inwoners, een BBP van US$ 4,5 miljard in 2025 en 93% bosbedekking. Offshore olie en gas wordt binnenkort ontwikkeld en de behoefte aan infrastructuur is groot.","戰略區位":"Strategische ligging","南美洲與加勒比海雙市場門戶。":"Toegangspoort tot Zuid-Amerikaanse en Caribische markten.","資源豐富":"Rijke hulpbronnen","黃金、石油、林木與肥沃農地。":"Goud, olie, hout en vruchtbare landbouwgrond.","多語環境":"Meertalig","荷語為官方語言，英語廣泛通行，華語社群活躍。":"Nederlands is de officiële taal, Engels wordt veel gesproken en er is een actieve Chineestalige gemeenschap.","2025 年 GDP":"BBP 2025","億美元":"miljard US$","森林覆蓋率":"Bosbedekking","中蘇貿易額":"Handel China–Suriname","4.24 億美元":"US$ 424 miljoen","貿易增長":"Handelsgroei","2024 年，同比增長":"2024, jaar op jaar","需要更完整的投資環境資料？":"Meer weten over het investeringsklimaat?","參閱《對外投資合作國別指南－蘇里南（2025 年版）》":"Zie de landengids voor buitenlandse investeringen – Suriname (editie 2025)","重點產業商機":"Kansen per sector","結合香港產業優勢與蘇里南發展需求，本會鎖定六大合作領域。":"Door Hong Kong sterktes te combineren met de Surinaamse behoeften richten wij ons op zes sectoren.","農業與食品加工":"Landbouw & voedselverwerking","稻作機械化":"Mechanisering rijstteelt","冷鏈物流":"Koelketenlogistiek","熱帶水果加工":"Verwerking tropisch fruit","高度推薦":"Sterk aanbevolen","能源與礦產":"Energie & mijnbouw","油服供應鏈":"Olieveld-dienstverlening","太陽能微電網":"Zonne-microgrids","礦業設備":"Mijnbouwapparatuur","林業與永續發展":"Bosbouw & duurzaamheid","碳權交易":"Koolstofhandel","認證木材":"Gecertificeerd hout","生態保育科技":"Natuurbeschermingstechnologie","成長潛力":"Groeipotentieel","觀光與生態旅遊":"Toerisme & ecotoerisme","雨林生態旅宿":"Ecolodges in het regenwoud","旅遊平台":"Reisplatforms","文化遺產導覽":"Erfgoedtours","物流與港口建設":"Logistiek & havens","港埠自動化":"Havenautomatisering","倉儲管理系統":"Magazijnbeheersystemen","道路工程":"Wegenbouw","持續關注":"Volgen","數字與藍色經濟":"Digitale & blauwe economie","數字經濟":"Digitale economie","藍色經濟":"Blauwe economie","智慧城市":"Smartcity","商機媒合流程":"Matchmakingproces","提交需求後，本會按項目性質安排對接。":"Na uw aanvraag regelen wij matching op basis van het projecttype.","填寫企業資料與合作需求":"Deel uw bedrijfsprofiel en wensen","需求訪談":"Intakegesprek","秘書處與您確認需求":"Het secretariaat bevestigt uw wensen","夥伴篩選":"Partnerselectie","按項目篩選政府與業界對象":"Wij selecteren overheids- en bedrijfspartners voor het project","安排會晤":"Gesprekken","線上或實地一對一洽談":"Eén-op-één, online of ter plaatse","後續追蹤":"Opvolging","協助簽約與落地服務":"Hulp bij contracten en vestiging","市場研究報告":"Marktonderzoeksrapporten","會刊及政策文件":"Tijdschrift & beleidsdocumenten","124 頁 · 2026.12":"124 pagina's · 2026.12","免費":"Gratis","《中國對拉丁美洲和加勒比":"Beleidsdocument van China over Latijns-Amerika","政策文件》專題摘錄":"en het Caribisch gebied – uittreksels","線上瀏覽 · 2025.12":"Online lezen · 2025.12","線上閱覽":"Online lezen","《對外投資合作國別指南":"Landengids voor buitenlandse investeringen","－蘇里南（2025 年版）》":"– Suriname (editie 2025)","線上瀏覽 · 2025":"Online lezen · 2025","商機媒合申請":"Aanvraag matchmaking","請填寫表單，經貿發展組專員將於 3 個工作天內與您聯繫。":"Vul het formulier in; ons team Handelsontwikkeling neemt binnen 3 werkdagen contact op.","秘書處":"Secretariaat","經貿發展組":"Handelsontwikkeling","公司名稱":"Bedrijfsnaam","商業登記號碼":"Handelsregisternummer","聯絡人":"Contactpersoon","電子郵件":"E-mail","產業類別":"Sector","請選擇產業類別":"Kies een sector","數位與醫療科技":"Digitale & zorgtechnologie","合作類型（可複選）":"Soort samenwerking (meerdere mogelijk)","產品出口":"Export","尋找代理商":"Distributeur zoeken","技術合作":"Technische samenwerking","直接投資":"Directe investering","參加考察團":"Deelnemen aan handelsmissie","需求說明":"Uw wensen","我已閱讀並同意本會隱私權政策，並同意資料用於媒合服務。":"Ik heb het privacybeleid gelezen en ga akkoord met het gebruik van mijn gegevens voor matchmaking.","送出申請":"Aanvraag verzenden","促進中國內地、香港與蘇里南共和國之經貿投資、文化及教育交流，搭建官方溝通與民間合作的常態平台。":"Wij bevorderen handels-, investerings-, culturele en onderwijsuitwisseling tussen het Chinese vasteland, Hongkong en de Republiek Suriname en bouwen een vast platform voor officieel overleg en samenwerking met het bedrijfsleven.","宗旨與沿革":"Missie & geschiedenis","組織架構":"Organisatie","理監事名單":"Bestuursleden","年度報告":"Jaarverslagen","經貿考察":"Handelsmissies","文化活動":"Culturele evenementen","資源":"Bronnen","法規資訊":"Regelgeving","簽證須知":"Visuminformatie","常見問題":"Veelgestelde vragen","聯絡資訊":"Contactgegevens","香港旺角通菜街 1A-1L 號 威達商業大廈 20 字樓 08 室":"Room 08, 20/F, Vittoria Commercial Building, 1A-1L Tung Choi Street, Mong Kok, Hong Kong","週一至週五 09:00–18:00":"ma–vr 09:00–18:00","© 2026 蘇里南共和國經濟文化促進會 Suriname Economic & Cultural Promotion Association. All rights reserved.":"© 2026 Suriname Economische en Culturele Promotievereniging. Alle rechten voorbehouden.","搜尋":"Zoeken","選單":"Menu","例：寰宇農業科技股份有限公司":"bv. Global AgriTech bv","8 碼數字":"8-cijferig nummer","姓名 / 職稱":"Naam / functie","請簡述貴公司產品／服務及希望尋找的合作對象":"Beschrijf kort uw producten of diensten en de partners die u zoekt"}};
+    var HTML_LANG = { zh: 'zh-Hant', en: 'en', nl: 'nl' };
+    var textNodes = [], attrs = [], node;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var p = n.parentElement;
+      return (!p || p.closest('script, style, [data-i18n-skip]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    } });
+    while ((node = walker.nextNode())) textNodes.push({ node: node, orig: node.nodeValue });
+    document.querySelectorAll('[placeholder], [aria-label]').forEach(function (el) {
+      ['placeholder', 'aria-label'].forEach(function (a) { if (el.hasAttribute(a)) attrs.push({ el: el, attr: a, orig: el.getAttribute(a) }); });
+    });
+    var hides = document.querySelectorAll('[data-i18n-hide]');
+    var origTitle = document.title;
+    function tr(lang, src) { return lang === 'zh' ? src : ((DICT[lang] && DICT[lang][src]) || src); }
+    function apply(lang) {
+      if (!HTML_LANG[lang]) lang = 'zh';
+      textNodes.forEach(function (o) {
+        var key = o.orig.trim(), out = tr(lang, key);
+        o.node.nodeValue = out === key ? o.orig : o.orig.match(/^\s*/)[0] + out + o.orig.match(/\s*$/)[0];
+      });
+      attrs.forEach(function (o) { o.el.setAttribute(o.attr, tr(lang, o.orig)); });
+      hides.forEach(function (el) { el.style.display = lang === 'zh' ? '' : 'none'; });
+      document.title = lang === 'zh' ? origTitle : DICT[lang].__title;
+      document.documentElement.lang = HTML_LANG[lang];
+      document.querySelectorAll('.lang-btn').forEach(function (b) {
+        var on = b.getAttribute('data-lang') === lang;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.className = 'lang-btn rounded border px-2 py-0.5 ' + (on ? 'border-line bg-white text-forest' : 'border-transparent hover:text-forest');
+      });
+      try { localStorage.setItem('ecpa-lang', lang); } catch (e) {}
+    }
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-lang')); }); });
+    var saved = 'zh';
+    try { saved = localStorage.getItem('ecpa-lang') || 'zh'; } catch (e) {}
+    if (saved !== 'zh') apply(saved);
+  })();
+</script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>
