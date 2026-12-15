@@ -427,7 +427,7 @@
     "胡錫林 先生": "Mr. Hu Xi Lin",
     "會務顧問": "Adviseurs van de vereniging",
     "劉德宏 先生": "Mr. Lau Tak Wang",
-    "執行架構 · Office Bearers": "Bestuursleden",
+    "執行架構 · Office Bearers": "Bestuursfuncties",
     "主席 Chairman": "Voorzitter",
     "黃俊燊 先生": "Mr. Winson Wong",
     "副主席 Vice Chairman": "Ondervoorzitter",
